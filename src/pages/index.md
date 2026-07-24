@@ -21,7 +21,7 @@ socials:
 At BU, I am fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptigp.github.io), and I'm currently exploring topics in computer vision, with a broad interest in representation learning and generative models.
  
 <div class="bio-links">
-  <a href="/files/cv/Xavier_Thomas_CV_PhD-14.pdf" target="_blank" class="bio-link">
+  <a href="/files/cv/Xavier_Thomas_CV_Fa2026.pdf" target="_blank" class="bio-link">
     <i class="fas fa-file-pdf" aria-hidden="true"></i> CV
   </a>
   <span class="bio-link-sep" aria-hidden="true">/</span>
