@@ -124,7 +124,7 @@ At BU, I am fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptig
 <div class="pub-year-group"><span class="pub-year-group-label">2026</span><span class="pub-year-group-line"></span></div>
 <div class="publication-item">
   <div class="publication-content">
-    <div class="publication-title"><a href="/files/papers/regain/ReGAIN_Full_Paper.pdf" target="_blank" rel="noopener noreferrer">Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs</a></div>
+    <div class="publication-title"><a href="https://xthomasbu.github.io/ReGAIN/" target="_blank" rel="noopener noreferrer">Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> In MLLMs, the vision encoder captures the order of events in a video, but the language model partly forgets it. ReGAIN is a label-free post-training framework that recovers it using only the model's own vision encoder. It improves temporal reasoning across six MLLMs, by up to 7.2% on TimeBlind.</p>
     <div class="publication-authors"><u>Xavier Thomas</u>, Shraman Pramanick, Hoang Nguyen, Subhashini Venugopalan, Makarand Tapaswi, Deepti Ghadiyaram</div>
     <div class="publication-meta">
@@ -132,6 +132,7 @@ At BU, I am fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptig
         <span class="pub-badge pub-type">Under Review</span>
       </div>
       <div class="publication-links">
+        <a href="https://xthomasbu.github.io/ReGAIN/" class="pub-link"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a>
         <a href="/files/papers/regain/ReGAIN_Full_Paper.pdf" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
       </div>
     </div>
