@@ -129,8 +129,7 @@ At BU, I am fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptig
     <div class="publication-authors"><u>Xavier Thomas</u>, Shraman Pramanick, Hoang Nguyen, Subhashini Venugopalan, Makarand Tapaswi, Deepti Ghadiyaram</div>
     <div class="publication-meta">
       <div class="publication-badges">
-        <span class="pub-badge pub-type">Preprint</span>
-        <span class="pub-badge pub-year">2026</span>
+        <span class="pub-badge pub-type">Under Review</span>
       </div>
       <div class="publication-links">
         <a href="/files/papers/regain/ReGAIN_Full_Paper.pdf" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
