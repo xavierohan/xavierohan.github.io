@@ -133,7 +133,7 @@ At BU, I am fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptig
       </div>
       <div class="publication-links">
         <a href="https://xthomasbu.github.io/ReGAIN/" class="pub-link"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a>
-        <a href="/files/papers/regain/ReGAIN_Full_Paper.pdf" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://arxiv.org/abs/2612.03034" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
       </div>
     </div>
   </div>
