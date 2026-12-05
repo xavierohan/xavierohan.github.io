@@ -368,7 +368,7 @@ At BU, I am fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptig
     <img src="/img/my_imgs/brownlogo.jpeg" alt="Brown University">
   </div>
   <div class="experience-content">
-    <div class="experience-title">Research Intern</div>
+    <div class="experience-title">Research Collaborator</div>
     <div class="experience-org">Serre Lab, Brown University</div>
     <div class="experience-date">Sep 2021 – May 2022</div>
     <div class="experience-description">
@@ -383,7 +383,7 @@ At BU, I am fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptig
     <img src="/img/my_imgs/medialab.png" alt="MIT Media Lab">
   </div>
   <div class="experience-content">
-    <div class="experience-title">Research Assistant</div>
+    <div class="experience-title">Research Collaborator</div>
     <div class="experience-org">MIT Media Lab</div>
     <div class="experience-date">Jan 2021 – Nov 2021</div>
     <div class="experience-description">
