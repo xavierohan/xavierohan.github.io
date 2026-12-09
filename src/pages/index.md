@@ -18,9 +18,14 @@ socials:
 
 👋 Hi! I'm a second-year Ph.D. student in Computer Science at [Boston University](https://www.bu.edu/cs/), where I'm really fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptigp.github.io). I'm interested in how multimodal and generative models represent the visual world, where they fall short, and how we can make them better.
 
-Recently, I've been focused on finding these failures and fixing them. In [ReGAIN](https://xthomasbu.github.io/ReGAIN/), we found that multimodal LLMs forget the temporal structure their own vision encoders capture, and recovered it with label-free post-training. We also showed that the spatial reasoning of vision-language models collapses once familiar semantic cues are removed ([Semantic Richness or Geometric Reasoning?](https://xthomasbu.github.io/visual_invariance/), COLM 2026), and that existing video generation metrics miss broken human motion, so we built a new one grounded in how people actually move ([Generative Action Tell-Tales](https://xthomasbu.github.io/video-gen-evals/), ECCV 2026). Earlier, I looked inside diffusion models to understand what their features capture, and how to put them to use for tasks like domain generalization ([Revelio](https://revelio-diffusion.github.io/revelio/), [GUIDE](https://xthomasbu.github.io/GUIDE/), ICCV 2025).
-
 Before BU, I interned with the Content and User Understanding team at ShareChat. Along the way, I've had the privilege of working with some amazing people, each of whom shaped my research journey: [Abhimanyu Dubey](https://ai.facebook.com/people/abhimanyu-dubey/) (MIT Media Lab), [Sheldon Huang](https://www.cs.toronto.edu/~huang/) (FOR.ai), [Jose Dolz](https://josedolz.github.io) (ÉTS Montréal), [Victor Boutin](https://serre-lab.clps.brown.edu/person/victor-boutin/) and [Thomas Serre](https://vivo.brown.edu/display/tserre) (Brown University), [Vikram Gupta](https://www.linkedin.com/in/iamvikramgupta/) (ShareChat), and more recently, [Shraman Pramanick](https://shramanpramanick.github.io/) (Adobe Research), [Subhashini Venugopalan](https://vsubhashini.github.io/) (Google Research) and [Makarand Tapaswi](https://makarandtapaswi.github.io/) (IIIT Hyderabad).
+
+<details class="recent-work">
+<summary>What I've been working on recently</summary>
+
+Recently, I've been focused on finding where these models fail and fixing them. In [ReGAIN](https://xthomasbu.github.io/ReGAIN/), we found that multimodal LLMs forget the temporal structure their own vision encoders capture, and recovered it with label-free post-training. We also showed that the spatial reasoning of vision-language models collapses without familiar semantic cues ([Semantic Richness or Geometric Reasoning?](https://xthomasbu.github.io/visual_invariance/), COLM 2026), and built a video generation metric that catches broken human motion ([Generative Action Tell-Tales](https://xthomasbu.github.io/video-gen-evals/), ECCV 2026). Earlier, I looked inside diffusion models to understand what their features capture and how to put them to use ([Revelio](https://revelio-diffusion.github.io/revelio/), [GUIDE](https://xthomasbu.github.io/GUIDE/), ICCV 2025).
+
+</details>
  
 <div class="bio-links">
   <a href="/files/cv/Xavier_Thomas_CV_Fa2026.pdf" target="_blank" class="bio-link">
