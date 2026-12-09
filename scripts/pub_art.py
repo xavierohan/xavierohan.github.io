@@ -273,21 +273,28 @@ def guide():
                f'stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/>')
     out.append(hand(91, 140, 'diffusion', INK, 14))
     out.append(arrow(114, 90, 130, 90))
-    # four domain clusters, each its own shape and colour
-    def cluster(cx, cy, shape, col):
-        g = []
-        for _ in range(7):
-            x, y = cx + rnd.gauss(0, 6.5), cy + rnd.gauss(0, 5.5)
+    # latent space: faint axes, then one tidy cluster per domain (colour matches its card)
+    out.append(f'<path d="M134 24 V 128 H 236" fill="none" stroke="{GREY}" stroke-width="1.6" stroke-linecap="round"/>'
+               f'<path d="M130.5 29 L 134 23 L 137.5 29 M 231 124.5 L 237 128 L 231 131.5" fill="none" stroke="{GREY}" '
+               f'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>')
+    def cluster(cx, cy, shape, col, rx=17, ry=13, n=16):
+        import math
+        g = [f'<ellipse cx="{cx}" cy="{cy}" rx="{rx + 5}" ry="{ry + 5}" fill="{col}" fill-opacity=".12" '
+             f'stroke="{col}" stroke-width="1.2" stroke-dasharray="3 3"/>']
+        golden = math.pi * (3 - math.sqrt(5))
+        for i in range(n):  # sunflower layout: evenly spread, denser in the middle
+            r = math.sqrt((i + .5) / n)
+            t = i * golden
+            x = cx + r * rx * math.cos(t) + rnd.uniform(-.8, .8)
+            y = cy + r * ry * math.sin(t) + rnd.uniform(-.8, .8)
             if shape == 'o':
-                g.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{col}"/>')
+                g.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.5" fill="{col}"/>')
             elif shape == 's':
-                g.append(f'<rect x="{x - 3:.1f}" y="{y - 3:.1f}" width="6" height="6" fill="{col}"/>')
-            elif shape == 't':
-                g.append(f'<path d="M{x:.1f} {y - 3.8:.1f} l 3.6 6.4 h -7.2 z" fill="{col}"/>')
+                g.append(f'<rect x="{x - 2.3:.1f}" y="{y - 2.3:.1f}" width="4.6" height="4.6" rx=".6" fill="{col}"/>')
             else:
-                g.append(f'<path d="M{x:.1f} {y - 4:.1f} l 4 4 l -4 4 l -4 -4 z" fill="{col}"/>')
+                g.append(f'<path d="M{x:.1f} {y - 3:.1f} l 2.9 5.1 h -5.8 z" fill="{col}"/>')
         return ''.join(g)
-    out += [cluster(160, 44, 'o', CORAL), cluster(212, 70, 's', GREEN), cluster(166, 108, 't', BLUE)]
+    out += [cluster(162, 46, 'o', CORAL), cluster(210, 76, 's', BLUE), cluster(163, 104, 't', GREEN)]
     out.append(hand(182, 150, 'hidden domains', INK, 15))
     out.append(hand(182, 168, 'no labels needed', ORANGE, 13.5))
     return svg(''.join(out))
