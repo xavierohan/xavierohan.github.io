@@ -16,7 +16,7 @@ socials:
     link: https://twitter.com/xavierohan
 ---
 
-👋 Hi! I'm a second-year Ph.D. student in Computer Science at [Boston University](https://www.bu.edu/cs/), where I'm fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptigp.github.io). I'm interested in how multimodal and generative models represent the visual world, where they fall short, and how we can make them better.
+👋 Hi! I'm a second-year Ph.D. student in Computer Science at [Boston University](https://www.bu.edu/cs/), where I'm really fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptigp.github.io). I'm interested in how multimodal and generative models represent the visual world, where they fall short, and how we can make them better.
 
 Recently, I've been focused on finding these failures and fixing them. In [ReGAIN](https://xthomasbu.github.io/ReGAIN/), we found that multimodal LLMs forget the temporal structure their own vision encoders capture, and recovered it with label-free post-training. We also showed that the spatial reasoning of vision-language models collapses once familiar semantic cues are removed ([Semantic Richness or Geometric Reasoning?](https://xthomasbu.github.io/visual_invariance/), COLM 2026), and that existing video generation metrics miss broken human motion, so we built a new one grounded in how people actually move ([Generative Action Tell-Tales](https://xthomasbu.github.io/video-gen-evals/), ECCV 2026). Earlier, I looked inside diffusion models to understand what their features capture, and how to put them to use for tasks like domain generalization ([Revelio](https://revelio-diffusion.github.io/revelio/), [GUIDE](https://xthomasbu.github.io/GUIDE/), ICCV 2025).
 
