@@ -14,11 +14,23 @@ const { projects } = Astro.props.frontmatter;
 ---
 
 <Layout title={`Projects - ${SITE.title}`} activePage="projects">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+
+  <h1 class="page-heading">Projects</h1>
+
+  <h2 class="page-section">Research</h2>
+  <slot />
+
   {
     Object.keys(projects).map((key) => (
       <>
-        <h1 class="code-main-heading">{key}</h1>
-        <div grid="~ cols-1 sm:cols-2 gap-3" py-2 class="code-projects-grid">
+        <h2 class="page-section">{key}</h2>
+        <div grid="~ cols-1 sm:cols-2 gap-3" py-2>
           {projects[key].map((project) => (
             <Project client:load project={project} />
           ))}
@@ -26,30 +38,4 @@ const { projects } = Astro.props.frontmatter;
       </>
     ))
   }
-  <h1 class="projects-main-heading">Projects</h1>
-  <slot />
 </Layout>
-
-<style>
-  .code-main-heading {
-    @apply text-4xl font-medium text-c-dark mb-8;
-    letter-spacing: -0.05em;
-    line-height: 1.15;
-    font-weight: 500;
-  }
-
-  .code-main-heading:first-of-type {
-    @apply mt-0;
-  }
-
-  .projects-main-heading {
-    @apply text-4xl font-medium text-c-dark mb-12 mt-20;
-    letter-spacing: -0.05em;
-    line-height: 1.15;
-    font-weight: 500;
-  }
-
-  .code-projects-grid {
-    @apply mb-20;
-  }
-</style>

@@ -1,78 +1,52 @@
 ---
 import { SITE } from "@config";
-import type { ProjectItem } from "@types";
-import Project from "@components/Project";
 import Layout from "./Layout.astro";
+
+interface Writing {
+  title: string;
+  outlet: string;
+  link: string;
+  blurb?: string;
+  year?: number;
+}
 
 export interface Props {
   frontmatter: {
-    projects: Record<string, ProjectItem[]>;
+    writings: Writing[];
+    more?: { label: string; link: string };
   };
 }
 
-const { projects } = Astro.props.frontmatter;
+const { writings, more } = Astro.props.frontmatter;
 ---
 
 <Layout title={`Writings - ${SITE.title}`} activePage="writings">
-  <h1 class="writings-main-heading">Writings</h1>
-  <slot />
+  <h1 class="page-heading">Writings</h1>
+  <p class="page-lede">Every now and then I write things that aren't papers.</p>
+
+  <div class="writing-list">
+    {
+      writings.map((w) => (
+        <a class="writing-item" href={w.link} target="_blank" rel="noopener noreferrer">
+          <div class="writing-meta">
+            {w.outlet}
+            {w.year && <span> · {w.year}</span>}
+          </div>
+          <div class="writing-title">
+            {w.title}
+            <span class="writing-arrow" aria-hidden="true">↗</span>
+          </div>
+          {w.blurb && <p class="writing-blurb">{w.blurb}</p>}
+        </a>
+      ))
+    }
+  </div>
+
   {
-    Object.keys(projects).map((key) => (
-      <>
-        <h2 class="writings-section-heading">{key}</h2>
-        <div grid="~ cols-1 sm:cols-2 gap-3" py-2 class="writings-projects-grid">
-          {projects[key].map((project) => (
-            <Project client:load project={project} />
-          ))}
-        </div>
-      </>
-    ))
+    more && (
+      <a class="writing-more" href={more.link} target="_blank" rel="noopener noreferrer">
+        {more.label} →
+      </a>
+    )
   }
-  <p class="writings-footer-link">See more at <a href="https://paininthearsenal.com/author/xthomas/" target="_blank" rel="noopener noreferrer">https://paininthearsenal.com/author/xthomas/</a></p>
 </Layout>
-
-<style>
-  .writings-main-heading {
-    @apply text-4xl font-medium text-c-dark mb-12;
-    letter-spacing: -0.05em;
-    line-height: 1.15;
-    font-weight: 500;
-  }
-
-  .writings-section-heading {
-    @apply mt-20 mb-8 text-2xl font-medium text-c-dark;
-    letter-spacing: -0.04em;
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.03);
-    font-weight: 500;
-  }
-
-  html.dark .writings-section-heading {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-  }
-
-  .writings-section-heading:first-of-type {
-    @apply mt-0;
-  }
-
-  .writings-projects-grid {
-    @apply mb-16;
-  }
-
-  .writings-footer-link {
-    @apply mt-20 text-c-light text-sm;
-    letter-spacing: -0.01em;
-    line-height: 1.7;
-  }
-
-  .writings-footer-link a {
-    @apply text-c-active no-underline hover:underline;
-    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-    text-decoration-thickness: 1px;
-    text-underline-offset: 3px;
-  }
-
-  .writings-footer-link a:hover {
-    opacity: 0.75;
-  }
-</style>

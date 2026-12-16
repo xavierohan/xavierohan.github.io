@@ -6,7 +6,7 @@
 }
 
 .prose h2 {
-  @apply mt-20 mb-9 text-3xl font-medium text-c-dark;
+  @apply mt-14 mb-8 text-3xl font-medium text-c-dark;
   letter-spacing: -0.04em;
   padding-bottom: 0.65rem;
   border-bottom: none;
@@ -341,7 +341,7 @@ html.dark .prose .news-body {
 
 .prose hr {
   border-top: 1px solid rgba(0, 0, 0, 0.04);
-  margin: 3rem 0;
+  margin: 2.25rem 0;
 }
 
 html.dark .prose hr {
@@ -590,12 +590,23 @@ html.dark .prose .experience-item:hover {
 
 .prose .experience-image {
   @apply flex-shrink-0 w-16 h-16 flex items-center justify-center;
+  padding: 0.45rem;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
 }
 
 .prose .experience-image img {
   @apply max-w-full max-h-full object-contain;
   width: 100%;
   height: 100%;
+  margin: 0;
+}
+
+html.dark .prose .experience-image {
+  border-color: rgba(255, 255, 255, 0.1);
 }
 
 .prose .experience-content {
@@ -730,6 +741,95 @@ html.dark .prose .publication-image {
   @apply object-contain;
   width: 100%;
   height: 100%;
+}
+
+/* ── Projects & Writings pages ─────────────────────────────────────────── */
+.prose .page-heading {
+  @apply text-4xl font-medium text-c-dark mt-0 mb-3;
+  letter-spacing: -0.05em;
+  line-height: 1.15;
+}
+.prose .page-lede { @apply text-c-light mt-0 mb-2; }
+.prose h2.page-section { @apply mt-12 mb-6; }
+
+.prose .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+@media (max-width: 960px) { .prose .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .prose .project-grid { grid-template-columns: 1fr; } }
+.prose .project-card {
+  display: flex; flex-direction: column; overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08); border-radius: 14px; background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+.prose .project-card:hover { border-color: rgba(0, 0, 0, 0.16); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06); transform: translateY(-2px); }
+html.dark .prose .project-card { background: rgba(255, 255, 255, 0.03); border-color: rgba(255, 255, 255, 0.1); }
+.prose .project-thumb { display: block; aspect-ratio: 4 / 3; background: #fbf8f3; border-bottom: 1px solid rgba(0, 0, 0, 0.06); }
+.prose .project-thumb:hover { opacity: 1; }
+.prose .project-thumb img { display: block; width: 100%; height: 100%; margin: 0; object-fit: cover; }
+html.dark .prose .project-thumb img { filter: brightness(0.9); }
+.prose .project-body { display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; padding: 0.9rem 1rem 1rem; flex: 1; }
+.prose .project-body .pub-badge { margin-bottom: 0.2rem; }
+.prose a.project-name { @apply text-c-dark; font-size: 1.05em; font-weight: 500; letter-spacing: -0.02em; line-height: 1.35; }
+.prose a.project-name:hover { opacity: 0.75; }
+.prose .project-sub { @apply text-c-lighter; font-size: 0.82em; line-height: 1.45; }
+.prose .project-blurb { @apply text-c-light; font-size: 0.88em; line-height: 1.6; margin: 0.15rem 0 0.4rem; }
+.prose .project-links { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: auto; }
+
+.prose .project-feature {
+  margin-bottom: 2.5rem; overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08); border-radius: 14px; background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.prose .project-feature:hover { border-color: rgba(0, 0, 0, 0.14); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05); }
+html.dark .prose .project-feature { background: rgba(255, 255, 255, 0.03); border-color: rgba(255, 255, 255, 0.1); }
+.prose .project-feature-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
+  padding: 1.1rem 1.3rem 1.1rem; border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+html.dark .prose .project-feature-head { border-color: rgba(255, 255, 255, 0.08); }
+.prose .project-feature-text { display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem; min-width: 0; }
+.prose .project-feature-text .pub-badge { margin-bottom: 0.2rem; }
+.prose .project-feature .project-blurb { margin-bottom: 0; }
+.prose .project-feature .project-links { margin-top: 0.45rem; }
+.prose .project-feature-thumb { flex-shrink: 0; width: 11rem; aspect-ratio: 4 / 3; height: auto; margin: 0; border-radius: 10px; background: #fbf8f3; }
+html.dark .prose .project-feature-thumb { filter: brightness(0.9); }
+.prose .project-preview { position: relative; width: 100%; aspect-ratio: 16 / 10; min-height: 420px; background: #f5f5f5; }
+html.dark .prose .project-preview { background: #1a1a1a; }
+.prose .project-preview iframe { display: block; width: 100%; height: 100%; border: 0; }
+@media (max-width: 640px) {
+  .prose .project-feature-head { flex-direction: column-reverse; align-items: flex-start; gap: 0.8rem; }
+  .prose .project-feature-thumb { width: 100%; max-width: 16rem; }
+  .prose .project-preview { aspect-ratio: 3 / 4; min-height: 0; }
+}
+
+.prose .writing-list { display: flex; flex-direction: column; margin-top: 2.5rem; border-top: 1px solid rgba(0, 0, 0, 0.06); }
+html.dark .prose .writing-list { border-color: rgba(255, 255, 255, 0.08); }
+.prose a.writing-item {
+  display: block; color: inherit; font-size: inherit; text-decoration: none;
+  padding: 1.4rem 0.25rem; border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+html.dark .prose a.writing-item { border-color: rgba(255, 255, 255, 0.08); }
+.prose a.writing-item:hover { opacity: 1; text-decoration: none; }
+.prose .writing-meta { @apply text-c-lighter; font-size: 0.72em; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.prose .writing-title { @apply text-c-dark; font-size: 1.2em; font-weight: 500; letter-spacing: -0.02em; margin-top: 0.3rem; }
+.prose .writing-arrow { @apply text-c-lighter; display: inline-block; margin-left: 0.35rem; font-size: 0.8em; transition: transform 0.2s ease; }
+.prose a.writing-item:hover .writing-title { @apply text-c-active; }
+.prose a.writing-item:hover .writing-arrow { transform: translate(2px, -2px); }
+.prose .writing-blurb { @apply text-c-light; margin: 0.35rem 0 0; font-size: 0.9em; }
+.prose a.writing-more { display: inline-block; margin-top: 1.75rem; font-size: 0.9em; }
+
+/* mentors list: names read as acknowledgements, not navigation */
+.prose .acknowledgements a {
+  color: inherit;
+  font-size: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(127, 127, 127, 0.35);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.prose .acknowledgements a:hover {
+  @apply text-c-active;
+  text-decoration-color: currentColor;
+  opacity: 1;
 }
 
 /* collapsible "recent work" in the intro */

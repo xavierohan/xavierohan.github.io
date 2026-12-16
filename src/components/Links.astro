@@ -16,7 +16,7 @@ const { socials } = Astro.props;
         class="btn px-3 h-8 mr-1 mb-1"
         title={item.name || item.link}
         href={item.link}
-        target={isExternal(item.link) ? "_blank" : "_self"}
+        target={isExternal(item.link) || item.link.endsWith(".pdf") ? "_blank" : "_self"}
         rel="noopener noreferrer"
       >
         <div class={item.icon} w-4 h-4 />

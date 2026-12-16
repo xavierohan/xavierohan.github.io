@@ -1,273 +1,174 @@
 ---
 layout: ../layouts/Projects.astro
 projects:
-  Code:
-    - name: GUIDE
-      link: https://github.com/XThomasBU/GUIDE
-      desc: Code for "What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization"
-      tech:
-        - i-logos:python
-      repo: XThomasBU/GUIDE
-    - name: revelio
-      link: https://github.com/revelio-diffusion/revelio
-      desc: Code for "Revelio, Interpreting and Leveraging Visual Semantic Information in Diffusion Models"
-      tech:
-        - i-logos:python
-      repo: revelio-diffusion/revelio
-    - name: scope-diffusers
-      link: https://github.com/Ketansuhaas/scope-diffusers
-      desc: Code for "Progressive Prompt Detailing for Improved Alignment in Text-to-Image Generative Models"
-      tech:
-        - i-logos:python
-      repo: Ketansuhaas/scope-diffusers
+  Open source:
     - name: edubotics-core
       link: https://github.com/edubotics-ai/edubotics-core
-      desc: edubotics-core is an open-source Python library that allows developers to build LLM-based chatbots efficiently. It provides a comprehensive set of core modules for vector storage, retrieval, processing, with more to come.
+      desc: An open-source Python library for building LLM-based chatbots, with core modules for vector storage, retrieval and processing.
       tech:
         - i-logos:python
       repo: edubotics-ai/edubotics-core
     - name: edubotics-app
       link: https://github.com/edubotics-ai/edubotics-app
-      desc: Example application demonstrating how to build an application that incorporates the edubotics-core package. Includes templates and configuration files for creating intelligent chatbots.
+      desc: An example app built on edubotics-core, with templates and config files for setting up your own chatbot.
       tech:
         - i-logos:python
       repo: edubotics-ai/edubotics-app
     - name: sonar
       link: https://github.com/aidecentralized/sonar
-      desc: SONAR - Self-Organizing Network of Aggregated Representations
+      desc: "SONAR: Self-Organizing Network of Aggregated Representations."
       tech:
         - i-logos:python
       repo: aidecentralized/sonar
-    - name: AdaClust_DomainBed
-      link: https://github.com/xavierohan/AdaClust_DomainBed
-      desc: Code for AdaClust, Adaptive Methods for Aggregated Domain Generalization
-      tech:
-        - i-logos:python
-      repo: xavierohan/AdaClust_DomainBed
-    - name: diversity_vs_recognizability
-      link: https://github.com/serre-lab/diversity_vs_recognizability
-      desc: Code for Diversity vs. Recognizability, Human-like generalization in one-shot generative models
-      tech:
-        - i-logos:python
-      repo: serre-lab/diversity_vs_recognizability
 ---
 
-### Semantic Richness or Geometric Reasoning? The Fragility of VLM’s Visual Invariance
+<article class="project-feature">
+  <div class="project-feature-head">
+    <div class="project-feature-text">
+      <span class="pub-badge pub-type">Under Review</span>
+      <a class="project-name" href="https://xthomasbu.github.io/ReGAIN/" target="_blank" rel="noopener noreferrer">ReGAIN</a>
+      <div class="project-sub">Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs</div>
+      <p class="project-blurb">MLLMs forget the temporal order their own vision encoders capture. We recover it with label-free post-training.</p>
+      <div class="project-links"><a href="https://xthomasbu.github.io/ReGAIN/" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a><a href="https://arxiv.org/abs/2612.03034" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a></div>
+    </div>
+    <img class="project-feature-thumb no-zoom" src="/img/pubs/regain.png" alt="" width="240" height="180" loading="lazy">
+  </div>
+  <div class="project-preview">
+    <iframe src="https://xthomasbu.github.io/ReGAIN/" title="ReGAIN project page" loading="lazy" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+  </div>
+</article>
 
-<div class="webpage-embed-container">
-  <div class="webpage-embed-header">
-    <span class="webpage-embed-title">Semantic Richness or Geometric Reasoning? The Fragility of VLM’s Visual Invariance</span>
-    <a 
-      href="https://xthomasbu.github.io/visual_invariance/" 
-      target="_blank" 
-      rel="noopener noreferrer"
-      class="webpage-embed-link"
-      title="Open in new tab"
-    >
-      <span class="webpage-embed-icon">↗</span>
-    </a>
+<article class="project-feature">
+  <div class="project-feature-head">
+    <div class="project-feature-text">
+      <span class="pub-badge pub-venue pub-venue--colm">COLM 2026</span>
+      <a class="project-name" href="https://xthomasbu.github.io/visual_invariance/" target="_blank" rel="noopener noreferrer">Semantic Richness or Geometric Reasoning?</a>
+      <div class="project-sub">The Fragility of VLM’s Visual Invariance</div>
+      <p class="project-blurb">The spatial reasoning of vision-language models collapses once familiar semantic cues are removed.</p>
+      <div class="project-links"><a href="https://xthomasbu.github.io/visual_invariance/" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a><a href="https://arxiv.org/abs/2604.01848" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a></div>
+    </div>
+    <img class="project-feature-thumb no-zoom" src="/img/pubs/invariance.png" alt="" width="240" height="180" loading="lazy">
   </div>
-  <div class="webpage-embed-wrapper">
-    <iframe
-      src="https://xthomasbu.github.io/visual_invariance/"
-      class="webpage-embed-iframe"
-      title="Semantic Richness or Geometric Reasoning? The Fragility of VLM’s Visual Invariance"
-      loading="lazy"
-      allow="fullscreen"
-      sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-    ></iframe>
+  <div class="project-preview">
+    <iframe src="https://xthomasbu.github.io/visual_invariance/" title="Semantic Richness or Geometric Reasoning? project page" loading="lazy" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
   </div>
+</article>
+
+<article class="project-feature">
+  <div class="project-feature-head">
+    <div class="project-feature-text">
+      <span class="pub-badge pub-venue pub-venue--eccv">ECCV 2026</span>
+      <a class="project-name" href="https://xthomasbu.github.io/video-gen-evals/" target="_blank" rel="noopener noreferrer">Generative Action Tell-Tales</a>
+      <div class="project-sub">Assessing human motion in synthesized videos</div>
+      <p class="project-blurb">Video generation metrics miss broken human motion, so we built one grounded in how people actually move.</p>
+      <div class="project-links"><a href="https://xthomasbu.github.io/video-gen-evals/" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a><a href="https://arxiv.org/abs/2512.01803" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a></div>
+    </div>
+    <img class="project-feature-thumb no-zoom" src="/img/pubs/telltales.png" alt="" width="240" height="180" loading="lazy">
+  </div>
+  <div class="project-preview">
+    <iframe src="https://xthomasbu.github.io/video-gen-evals/" title="Generative Action Tell-Tales project page" loading="lazy" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+  </div>
+</article>
+
+<article class="project-feature">
+  <div class="project-feature-head">
+    <div class="project-feature-text">
+      <span class="pub-badge pub-venue pub-venue--cvpr">CVPR Findings 2026</span>
+      <a class="project-name" href="https://cskyl.github.io/MMA-Bench/" target="_blank" rel="noopener noreferrer">Some Modalities are More Equal Than Others</a>
+      <div class="project-sub">Decoding and Architecting Multimodal Integration in MLLMs</div>
+      <p class="project-blurb">Put audio, video and text in conflict, and MLLMs ignore which sense the question asks about. We train them to listen.</p>
+      <div class="project-links"><a href="https://cskyl.github.io/MMA-Bench/" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a><a href="https://arxiv.org/abs/2511.22826" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a></div>
+    </div>
+    <img class="project-feature-thumb no-zoom" src="/img/pubs/mma.png" alt="" width="240" height="180" loading="lazy">
+  </div>
+  <div class="project-preview">
+    <iframe src="https://cskyl.github.io/MMA-Bench/" title="Some Modalities are More Equal Than Others project page" loading="lazy" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+  </div>
+</article>
+
+<article class="project-feature">
+  <div class="project-feature-head">
+    <div class="project-feature-text">
+      <span class="pub-badge pub-venue pub-venue--iccv">ICCV 2025</span>
+      <a class="project-name" href="https://xthomasbu.github.io/GUIDE/" target="_blank" rel="noopener noreferrer">What’s in a Latent?</a>
+      <div class="project-sub">Leveraging Diffusion Latent Space for Domain Generalization</div>
+      <p class="project-blurb">Diffusion features group images by style with no labels, which helps classifiers generalize to new domains.</p>
+      <div class="project-links"><a href="https://xthomasbu.github.io/GUIDE/" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a><a href="https://arxiv.org/abs/2503.06698" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a><a href="https://github.com/XThomasBU/GUIDE" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
+    </div>
+    <img class="project-feature-thumb no-zoom" src="/img/pubs/guide.png" alt="" width="240" height="180" loading="lazy">
+  </div>
+  <div class="project-preview">
+    <iframe src="https://xthomasbu.github.io/GUIDE/" title="What’s in a Latent? project page" loading="lazy" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+  </div>
+</article>
+
+<article class="project-feature">
+  <div class="project-feature-head">
+    <div class="project-feature-text">
+      <span class="pub-badge pub-venue pub-venue--iccv">ICCV 2025</span>
+      <a class="project-name" href="https://revelio-diffusion.github.io/revelio/" target="_blank" rel="noopener noreferrer">Revelio</a>
+      <div class="project-sub">Interpreting and leveraging semantic information in diffusion models</div>
+      <p class="project-blurb">Opening up diffusion models to find which layers encode which visual concepts, and putting them to use.</p>
+      <div class="project-links"><a href="https://revelio-diffusion.github.io/revelio/" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a><a href="https://www.arxiv.org/abs/2411.16725" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a><a href="https://github.com/revelio-diffusion/revelio" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
+    </div>
+    <img class="project-feature-thumb no-zoom" src="/img/pubs/revelio.png" alt="" width="240" height="180" loading="lazy">
+  </div>
+  <div class="project-preview">
+    <iframe src="https://revelio-diffusion.github.io/revelio/" title="Revelio project page" loading="lazy" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+  </div>
+</article>
+
+<article class="project-feature">
+  <div class="project-feature-head">
+    <div class="project-feature-text">
+      <span class="pub-badge pub-venue pub-venue--cvpr">CVPR Workshop 2025 · Oral</span>
+      <a class="project-name" href="https://ketansuhaas.github.io/scope-diffusers" target="_blank" rel="noopener noreferrer">Progressive Prompt Detailing</a>
+      <div class="project-sub">Improved Alignment in Text-to-Image Generative Models</div>
+      <p class="project-blurb">Feed the prompt in coarse-to-fine steps while the image denoises, so the output matches long descriptions.</p>
+      <div class="project-links"><a href="https://ketansuhaas.github.io/scope-diffusers" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a><a href="https://arxiv.org/abs/2503.17794" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a><a href="https://github.com/Ketansuhaas/scope-diffusers" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
+    </div>
+    <img class="project-feature-thumb no-zoom" src="/img/pubs/scope.png" alt="" width="240" height="180" loading="lazy">
+  </div>
+  <div class="project-preview">
+    <iframe src="https://ketansuhaas.github.io/scope-diffusers" title="Progressive Prompt Detailing project page" loading="lazy" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+  </div>
+</article>
+
+<h2 class="page-section">Earlier papers</h2>
+
+<div class="project-grid">
+
+<article class="project-card">
+  <a class="project-thumb" href="https://arxiv.org/abs/2205.10370" target="_blank" rel="noopener noreferrer"><img src="/img/pubs/divrec.png" alt="" loading="lazy" width="240" height="180" class="no-zoom"></a>
+  <div class="project-body">
+    <span class="pub-badge pub-venue pub-venue--neurips">NeurIPS 2022</span>
+    <a class="project-name" href="https://arxiv.org/abs/2205.10370" target="_blank" rel="noopener noreferrer">Diversity vs. Recognizability</a>
+    <div class="project-sub">Human-like generalization in one-shot generative models</div>
+    <p class="project-blurb">A framework for comparing one-shot generative models with people, on how diverse and how recognizable their samples are.</p>
+    <div class="project-links"><a href="https://arxiv.org/abs/2205.10370" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a><a href="https://github.com/serre-lab/diversity_vs_recognizability" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
+  </div>
+</article>
+
+<article class="project-card">
+  <a class="project-thumb" href="https://arxiv.org/abs/2212.11109" target="_blank" rel="noopener noreferrer"><img src="/img/pubs/mavic.png" alt="" loading="lazy" width="240" height="180" class="no-zoom"></a>
+  <div class="project-body">
+    <span class="pub-badge pub-type">Preprint 2022</span>
+    <a class="project-name" href="https://arxiv.org/abs/2212.11109" target="_blank" rel="noopener noreferrer">MAViC</a>
+    <div class="project-sub">Multimodal Active Learning for Video Captioning</div>
+    <p class="project-blurb">Active learning for video captioning that accounts for uncertainty in both what the model sees and what it says.</p>
+    <div class="project-links"><a href="https://arxiv.org/abs/2212.11109" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a></div>
+  </div>
+</article>
+
+<article class="project-card">
+  <a class="project-thumb" href="https://arxiv.org/abs/2112.04766" target="_blank" rel="noopener noreferrer"><img src="/img/pubs/adaptive.png" alt="" loading="lazy" width="240" height="180" class="no-zoom"></a>
+  <div class="project-body">
+    <span class="pub-badge pub-type">Preprint 2021</span>
+    <a class="project-name" href="https://arxiv.org/abs/2112.04766" target="_blank" rel="noopener noreferrer">AdaClust</a>
+    <div class="project-sub">Adaptive Methods for Aggregated Domain Generalization</div>
+    <p class="project-blurb">Domain generalization without domain labels: cluster the data into pseudo-domains, then adapt to them.</p>
+    <div class="project-links"><a href="https://arxiv.org/abs/2112.04766" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a><a href="https://github.com/xavierohan/AdaClust_DomainBed" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
+  </div>
+</article>
+
 </div>
-
-### Generative Action Tell-Tales: Assessing human motion in synthesized videos
-
-<div class="webpage-embed-container">
-  <div class="webpage-embed-header">
-    <span class="webpage-embed-title">Generative Action Tell-Tales: Assessing human motion in synthesized videos</span>
-    <a 
-      href="https://xthomasbu.github.io/video-gen-evals/" 
-      target="_blank" 
-      rel="noopener noreferrer"
-      class="webpage-embed-link"
-      title="Open in new tab"
-    >
-      <span class="webpage-embed-icon">↗</span>
-    </a>
-  </div>
-  <div class="webpage-embed-wrapper">
-    <iframe
-      src="https://xthomasbu.github.io/video-gen-evals/"
-      class="webpage-embed-iframe"
-      title="Generative Action Tell-Tales: Assessing human motion in synthesized videos"
-      loading="lazy"
-      allow="fullscreen"
-      sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-    ></iframe>
-  </div>
-</div>
-
-### Some Modalities are More Equal Than Others: Decoding and Architecting Multimodal Integration in MLLMs
-
-<div class="webpage-embed-container">
-  <div class="webpage-embed-header">
-    <span class="webpage-embed-title">Some Modalities are More Equal Than Others: Decoding and Architecting Multimodal Integration in MLLMs</span>
-    <a 
-      href="https://cskyl.github.io/MMA-Bench/" 
-      target="_blank" 
-      rel="noopener noreferrer"
-      class="webpage-embed-link"
-      title="Open in new tab"
-    >
-      <span class="webpage-embed-icon">↗</span>
-    </a>
-  </div>
-  <div class="webpage-embed-wrapper">
-    <iframe
-      src="https://cskyl.github.io/MMA-Bench/"
-      class="webpage-embed-iframe"
-      title="Some Modalities are More Equal Than Others: Decoding and Architecting Multimodal Integration in MLLMs"
-      loading="lazy"
-      allow="fullscreen"
-      sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-    ></iframe>
-  </div>
-</div>
-
-### What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization
-
-<div class="webpage-embed-container">
-  <div class="webpage-embed-header">
-    <span class="webpage-embed-title">What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization</span>
-    <a 
-      href="https://xthomasbu.github.io/GUIDE/" 
-      target="_blank" 
-      rel="noopener noreferrer"
-      class="webpage-embed-link"
-      title="Open in new tab"
-    >
-      <span class="webpage-embed-icon">↗</span>
-    </a>
-  </div>
-  <div class="webpage-embed-wrapper">
-    <iframe
-      src="https://xthomasbu.github.io/GUIDE/"
-      class="webpage-embed-iframe"
-      title="What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization"
-      loading="lazy"
-      allow="fullscreen"
-      sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-    ></iframe>
-  </div>
-</div>
-
-### Revelio: Interpreting and leveraging semantic information in diffusion models
-
-<div class="webpage-embed-container">
-  <div class="webpage-embed-header">
-    <span class="webpage-embed-title">Revelio: Interpreting and leveraging semantic information in diffusion models</span>
-    <a 
-      href="https://revelio-diffusion.github.io/revelio/" 
-      target="_blank" 
-      rel="noopener noreferrer"
-      class="webpage-embed-link"
-      title="Open in new tab"
-    >
-      <span class="webpage-embed-icon">↗</span>
-    </a>
-  </div>
-  <div class="webpage-embed-wrapper">
-    <iframe
-      src="https://revelio-diffusion.github.io/revelio/"
-      class="webpage-embed-iframe"
-      title="Revelio: Interpreting and leveraging semantic information in diffusion models"
-      loading="lazy"
-      allow="fullscreen"
-      sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-    ></iframe>
-  </div>
-</div>
-
-### Progressive Prompt Detailing for Improved Alignment in Text-to-Image Generative Models
-
-<div class="webpage-embed-container">
-  <div class="webpage-embed-header">
-    <span class="webpage-embed-title">Progressive Prompt Detailing for Improved Alignment in Text-to-Image Generative Models</span>
-    <a 
-      href="https://ketansuhaas.github.io/scope-diffusers" 
-      target="_blank" 
-      rel="noopener noreferrer"
-      class="webpage-embed-link"
-      title="Open in new tab"
-    >
-      <span class="webpage-embed-icon">↗</span>
-    </a>
-  </div>
-  <div class="webpage-embed-wrapper">
-    <iframe
-      src="https://ketansuhaas.github.io/scope-diffusers"
-      class="webpage-embed-iframe"
-      title="Progressive Prompt Detailing for Improved Alignment in Text-to-Image Generative Models"
-      loading="lazy"
-      allow="fullscreen"
-      sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
-    ></iframe>
-  </div>
-</div>
-
-## edubotics-core: An Open-Source Python Library for Building LLM-based Applications
-
-edubotics-core is an open-source Python library that allows developers to build LLM-based chatbots efficiently. It provides a comprehensive set of core modules for vector storage, retrieval, processing, with more to come.
-
-<img src="https://github.com/edubotics-ai/.github/blob/main/assets/images/edubot-mascot.png?raw=true" class="paper-images"  width="30%" height="30%"/>
-
-**Installation:**
-
-```bash
-pip install edubotics-core
-```
-
-Code: https://github.com/edubotics-ai/edubotics-core
-
-Full Documentation: http://docs.edubotics.ai
-
-Applications built with edubotics-core: https://github.com/edubotics-ai/edubotics-app
-
-<img src="/img/my_imgs/edubotics_1.png" class="paper-images"  width="100%" height="100%"/>
-<img src="/img/my_imgs/edubotics_2.png" class="paper-images"  width="100%" height="100%"/>
-&nbsp;
-
-## MAViC: Multimodal Active Learning for Video Captioning
-
-A large number of annotated video-caption pairs are required for training video captioning models, resulting in high annotation costs. Active learning can be instrumental in reducing these annotation requirements. However, active learning for video captioning is challenging because multiple semantically similar captions are valid for a video, resulting in high entropy outputs even for less-informative samples. Moreover, video captioning algorithms are multimodal in nature with a visual encoder and language decoder. Further, the sequential and combinatorial nature of the output makes the problem even more challenging. In this work, we introduce MAViC which leverages our proposed Multimodal Semantics Aware Sequential Entropy (M-SASE) based acquisition function to address the challenges of active learning approaches for video captioning. Our approach integrates semantic similarity and uncertainty of both visual and language dimensions in the acquisition function. Our detailed experiments empirically demonstrate the efficacy of M-SASE for active learning for video captioning and improve on the baselines by a large margin.
-
-<img src="/img/my_imgs/MAVIC.png" class="paper-images"  width="100%" height="100%"/>
-
-Full Paper: [https://arxiv.org/abs/2212.11109](https://arxiv.org/abs/2212.11109)
-
-&nbsp;
-
-## AdaClust: Adaptive Methods for Aggregated Domain Generalization
-
-Domain generalization involves learning a classifier from a heterogeneous collection of training sources such that it generalizes to data drawn from similar unknown target domains, with applications in large-scale learning and personalized inference. In many settings, privacy concerns prohibit obtaining domain labels for the training data samples, and instead only have an aggregated collection of training points. Existing approaches that utilize domain labels to create domain-invariant feature representations are inapplicable in this setting, requiring alternative approaches to learn generalizable classifiers. In this work, we propose a domain-adaptive approach to this problem, which operates in two steps: (a) we cluster training data within a carefully chosen feature space to create pseudo-domains, and (b) using these pseudo-domains we learn a domain-adaptive classifier that makes predictions using information about both the input and the pseudo-domain it belongs to. Our approach achieves state-of-the-art performance on a variety of domain generalization benchmarks without using domain labels whatsoever. Furthermore, we provide novel theoretical guarantees on domain generalization  in using cluster information. Our approach is amenable to ensemble-based methods and provides substantial gains even on large-scale benchmark datasets.
-
-<img src="/img/my_imgs/main_cvpr22_new.jpg" class="paper-images"/>
-
-Full Paper: [https://arxiv.org/abs/2112.04766](https://arxiv.org/abs/2112.04766) 
-
-Code: [https://github.com/xavierohan/AdaClust_DomainBed](https://github.com/xavierohan/AdaClust_DomainBed)
-
-&nbsp;
-
-## Diversity vs. Recognizability: Human-like generalization in one-shot generative models
-
-Robust generalization to new concepts has long remained a distinctive feature of human intelligence. However, recent progress in deep generative models has now led to neural architectures capable of synthesizing novel instances of unknown visual concepts from a single training example. Yet, a more precise comparison between these models and humans is not possible because existing performance metrics for generative models (i.e., FID, IS, likelihood) are not appropriate for the one-shot generation scenario. Here, we propose a new framework to evaluate one-shot generative models along two axes: sample recognizability vs. diversity  (i.e., intra-class variability). Using this framework, we perform a systematic evaluation of representative one-shot generative models on the Omniglot handwritten dataset. We first show that GAN-like and VAE-like models fall on opposite ends of the diversity-recognizability space. Extensive analyses of the effect of key model parameters further revealed that spatial attention and context integration have a linear contribution to the diversity-recognizability trade-off. In contrast, disentanglement transports the model along a parabolic curve that could be used to maximize recognizability. Using the diversity-recognizability framework, we were able to identify models and parameters that closely approximate human data.
-
-<div style="display: flex; justify-content: space-between; align-items: center;">
-  <img src="/img/my_imgs/Fig_serrelab_resized.png" class="paper-images" width="50%" height="50%"/>
-  <img src="/img/my_imgs/div_vs_rec2.png" class="paper-images" width="50%" height="50%"/>
-</div>
-
-
-Full Paper: [https://arxiv.org/abs/2205.10370](https://arxiv.org/abs/2205.10370) 
-
-Code: [https://github.com/serre-lab/diversity_vs_recognizability](https://github.com/serre-lab/diversity_vs_recognizability)

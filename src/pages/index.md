@@ -4,6 +4,9 @@ name: Xavier Thomas
 subname: (Rohan)
 avatar: img/my_imgs/prof_pic.jpg
 socials:
+  - icon: "fas fa-file-pdf"
+    name: CV
+    link: /files/cv/Xavier_Thomas_CV_Fa2026.pdf
   - icon: "fas fa-envelope"
     link: "mailto:xavierohan1@gmail.com"
   - icon: "fab fa-github"
@@ -18,7 +21,11 @@ socials:
 
 👋 Hi! I'm a second-year Ph.D. student in Computer Science at [Boston University](https://www.bu.edu/cs/), where I'm really fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptigp.github.io). I'm interested in how multimodal and generative models represent the visual world, where they fall short, and how we can make them better.
 
+<div class="acknowledgements">
+
 Before BU, I worked with the Content and User Understanding team at ShareChat. Along the way, I've had the privilege of working with some amazing people, each of whom shaped my research journey: [Abhimanyu Dubey](https://ai.facebook.com/people/abhimanyu-dubey/) (MIT Media Lab), [Sheldon Huang](https://www.cs.toronto.edu/~huang/) (FOR.ai), [Jose Dolz](https://josedolz.github.io) (ÉTS Montréal), [Victor Boutin](https://serre-lab.clps.brown.edu/person/victor-boutin/) and [Thomas Serre](https://vivo.brown.edu/display/tserre) (Brown University), [Vikram Gupta](https://www.linkedin.com/in/iamvikramgupta/) (ShareChat), and more recently, [Shraman Pramanick](https://shramanpramanick.github.io/) (Adobe Research), [Subhashini Venugopalan](https://vsubhashini.github.io/) (Google Research) and [Makarand Tapaswi](https://makarandtapaswi.github.io/) (IIIT Hyderabad).
+
+</div>
 
 <details class="recent-work">
 <summary>What I've been working on recently</summary>
@@ -27,36 +34,8 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 
 </details>
  
-<div class="bio-links">
-  <a href="/files/cv/Xavier_Thomas_CV_Fa2026.pdf" target="_blank" class="bio-link">
-    <i class="fas fa-file-pdf" aria-hidden="true"></i> CV
-  </a>
-  <span class="bio-link-sep" aria-hidden="true">/</span>
-  <a href="mailto:xavierohan1@gmail.com" class="bio-link">
-    <i class="fas fa-envelope" aria-hidden="true"></i> Email
-  </a>
-</div>
 
 ---
-
-## Education
-
-<div class="section-container">
-<div class="experience-item">
-  <div class="experience-content">
-    <div class="experience-title">Ph.D. in Computer Science <span class="experience-date-inline">2025 – Present</span></div>
-    <div class="experience-title" style="margin-top: 0.25rem; font-weight: normal;">M.S. in Artificial Intelligence <span class="experience-date-inline">2023 – 2025</span></div>
-    <div class="experience-org">Boston University</div>
-  </div>
-</div>
-
-<div class="experience-item">
-  <div class="experience-content">
-    <div class="experience-title">B.Tech. in Electronics and Instrumentation <span class="experience-date-inline">2018 – 2022</span></div>
-    <div class="experience-org">Manipal Institute of Technology <span class="experience-subtitle-inline">· Minor in Computational Intelligence</span></div>
-  </div>
-</div>
-</div>
 
 ## News
 
@@ -123,6 +102,26 @@ Recently, I've been focused on finding where these models fail and fixing them. 
       <p class="news-body"><a href="https://revelio-diffusion.github.io/revelio/" class="news-emphasis">Revelio: Interpreting and leveraging semantic information in diffusion models</a> accepted as an oral at the MIV Workshop, CVPR 2025.</p>
     </article>
   </div>
+</div>
+
+## Education
+
+<div class="section-container">
+<div class="experience-item">
+  <div class="experience-content">
+    <div class="experience-title">Ph.D. in Computer Science <span class="experience-date-inline">2025 – Present</span></div>
+    <div class="experience-title" style="margin-top: 0.25rem; font-weight: normal;">M.S. in Artificial Intelligence <span class="experience-date-inline">2023 – 2025</span></div>
+    <div class="experience-org">Boston University</div>
+    <div class="experience-advisor">Advisor: <a href="https://deeptigp.github.io">Prof. Deepti Ghadiyaram</a></div>
+  </div>
+</div>
+
+<div class="experience-item">
+  <div class="experience-content">
+    <div class="experience-title">B.Tech. in Electronics and Instrumentation <span class="experience-date-inline">2018 – 2022</span></div>
+    <div class="experience-org">Manipal Institute of Technology <span class="experience-subtitle-inline">· Minor in Computational Intelligence</span></div>
+  </div>
+</div>
 </div>
 
 ## Research
@@ -389,7 +388,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
     <div class="experience-org">Serre Lab, Brown University</div>
     <div class="experience-date">Sep 2021 – May 2022</div>
     <div class="experience-description">
-      Developed a <strong>novel evaluation framework for one-shot generative models</strong>, introducing new metrics for recognizability (human interpretability) and diversity (concept coverage) to enable systematic comparisons. Benchmarked 4 representative generative architectures against human performance on the Omniglot dataset.
+      Developed a novel evaluation framework for one-shot generative models, introducing new metrics for recognizability (human interpretability) and diversity (concept coverage) to enable systematic comparisons. Benchmarked 4 representative generative architectures against human performance on the Omniglot dataset.
     </div>
     <div class="experience-advisor">Advisors: <a href="https://serre-lab.clps.brown.edu/person/victor-boutin/">Dr. Victor Boutin</a>, <a href="https://vivo.brown.edu/display/tserre">Prof. Thomas Serre</a></div>
   </div>
@@ -404,7 +403,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
     <div class="experience-org">MIT Media Lab</div>
     <div class="experience-date">Jan 2021 – Nov 2021</div>
     <div class="experience-description">
-      Created a <strong>novel algorithm for privacy-preserving domain generalization</strong> that recovers domain information by removing class-specific noise from latent features, enabling the training of robust, domain-adaptive classifiers. Outperformed state-of-the-art methods that require domain supervision on multiple benchmarks.
+      Created a novel algorithm for privacy-preserving domain generalization that recovers domain information by removing class-specific noise from latent features, enabling the training of robust, domain-adaptive classifiers. Outperformed state-of-the-art methods that require domain supervision on multiple benchmarks.
     </div>
     <div class="experience-advisor">Advisor: <a href="https://ai.facebook.com/people/abhimanyu-dubey/">Dr. Abhimanyu Dubey</a></div>
   </div>
@@ -419,7 +418,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
     <div class="experience-org">École de technologie supérieure (ÉTS), Montréal</div>
     <div class="experience-date">Jul 2021 – Sep 2021</div>
     <div class="experience-description">
-      Extended <strong>sub-category exploration methods</strong> for Weakly Supervised Semantic Segmentation by clustering image features to generate more accurate pseudo-labels. Designed novel constraint-based refinements to enhance object localization in Class Activation Maps (CAMs), improving mIoU scores on PASCAL VOC 2012.
+      Extended sub-category exploration methods for Weakly Supervised Semantic Segmentation by clustering image features to generate more accurate pseudo-labels. Designed novel constraint-based refinements to enhance object localization in Class Activation Maps (CAMs), improving mIoU scores on PASCAL VOC 2012.
     </div>
     <div class="experience-advisor">Advisor: <a href="https://josedolz.github.io">Dr. Jose Dolz</a></div>
   </div>
@@ -434,7 +433,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
     <div class="experience-org">FOR.ai (now Cohere For AI)</div>
     <div class="experience-date">Oct 2020 – Aug 2021</div>
     <div class="experience-description">
-      Contributed to a <strong>large-scale benchmarking study of Out-of-Distribution (OOD) detection</strong> in computer vision models, establishing baselines for evaluating robustness under distribution shifts. Collaborated with researchers from Google Brain, University of Oxford, and Vector Institute.
+      Contributed to a large-scale benchmarking study of Out-of-Distribution (OOD) detection in computer vision models, establishing baselines for evaluating robustness under distribution shifts. Collaborated with researchers from Google Brain, University of Oxford, and Vector Institute.
     </div>
     <div class="experience-advisor">Advisor: <a href="https://www.cs.toronto.edu/~huang/">Sheldon Huang</a></div>
   </div>
