@@ -19,9 +19,34 @@ const { socials } = Astro.props;
         target={isExternal(item.link) || item.link.endsWith(".pdf") ? "_blank" : "_self"}
         rel="noopener noreferrer"
       >
-        <div class={item.icon} w-4 h-4 />
-        {item.name && <div class="text-xs">{item.name}</div>}
+        <span class={`social-icon ${item.icon}`} />
+        {item.name && <span class="social-label">{item.name}</span>}
       </a>
     ))
   }
 </div>
+
+<style is:global>
+  /* every button: same icon box, same gap, same label type */
+  .social-icon {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+    line-height: 1;
+    vertical-align: middle !important;
+  }
+  .social-icon + .social-label {
+    margin-left: 0.45rem !important;
+  }
+  .social-label {
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.005em;
+    line-height: 1;
+  }
+</style>

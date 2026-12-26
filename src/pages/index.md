@@ -8,14 +8,19 @@ socials:
     name: CV
     link: /files/cv/Xavier_Thomas_CV_Fa2026.pdf
   - icon: "fas fa-envelope"
+    name: Email
     link: "mailto:xavierohan1@gmail.com"
   - icon: "fab fa-github"
+    name: GitHub
     link: https://github.com/xavierohan
   - icon: "fab fa-linkedin"
+    name: LinkedIn
     link: https://www.linkedin.com/in/xavierohan
-  - icon: "i-academicons:google-scholar"
+  - icon: "i-simple-icons:googlescholar"
+    name: Scholar
     link: https://scholar.google.com/citations?user=U5Qor54AAAAJ
-  - icon: "fab fa-twitter"
+  - icon: "i-custom:x"
+    name: X
     link: https://twitter.com/xavierohan
 ---
 
