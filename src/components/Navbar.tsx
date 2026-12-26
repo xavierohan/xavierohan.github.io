@@ -48,15 +48,13 @@ export const Navbar: Component<{
 
       <nav hstack space-x-5>
         <a nav-item href="/projects" title="Projects">
-          <div i-ph:flask-duotone class="md:hidden" />  {/* Assuming 'i-ph:flask-duotone' is the icon for experiments */}
           <span class={`${props.activePage === "projects" ? 'text-c-dark font-medium' : ''}`}>
             Projects
           </span>
         </a>
 
         <a nav-item href="/writings" title="Writings">
-          <div i-ph:pencil-duotone class="md:hidden" />  {/* Assuming 'i-ph:pencil-duotone' is the icon for writing */}
-          <span class={`lt-md:hidden ${props.activePage === "writings" ? 'text-c-dark font-medium' : ''}`}>
+          <span class={`${props.activePage === "writings" ? 'text-c-dark font-medium' : ''}`}>
             Writings
           </span>
         </a>

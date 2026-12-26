@@ -66,5 +66,19 @@ export default defineConfig({
     presetTypography()
   ],
   transformers: [transformerDirectives(), transformerVariantGroup()],
-  safelist: "prose prose-lg mx-auto".split(" ")
+  safelist: [
+    ..."prose prose-lg mx-auto".split(" "),
+    // icons used inside markdown pages
+    "i-fa6-brands:github",
+    "i-fa6-brands:linkedin",
+    "i-fa6-solid:chalkboard-user",
+    "i-fa6-solid:envelope",
+    "i-fa6-solid:file-lines",
+    "i-fa6-solid:file-pdf",
+    "i-fa6-solid:globe",
+    "i-fa6-solid:graduation-cap",
+    "i-fa6-solid:message",
+    "i-fa6-solid:microphone",
+    "i-fa6-solid:microphone-lines",
+  ]
 });

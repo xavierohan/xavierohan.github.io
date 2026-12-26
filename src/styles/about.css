@@ -80,3 +80,20 @@
   font-size: 0.85em;
   user-select: none;
 }
+
+/* header: name + links on the left, photo on the right; on phones the links take the full width */
+.about-header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "name avatar" "links avatar";
+  align-items: end;
+  column-gap: 1rem;
+}
+.about-header .about-name { grid-area: name; }
+.about-header .about-links { grid-area: links; }
+.about-header .about-avatar { grid-area: avatar; align-self: end; margin-bottom: 0.25rem; }
+@media (max-width: 639px) {
+  .about-header { grid-template-areas: "name avatar" "links links"; align-items: center; row-gap: 0.25rem; }
+  .about-header .about-avatar { align-self: center; margin-bottom: 0; }
+  .about .prose .about-header h1 { margin-bottom: 0.75rem; }
+}

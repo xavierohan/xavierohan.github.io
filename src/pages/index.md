@@ -4,16 +4,16 @@ name: Xavier Thomas
 subname: (Rohan)
 avatar: img/my_imgs/prof_pic.jpg
 socials:
-  - icon: "fas fa-file-pdf"
+  - icon: "i-fa6-solid:file-pdf"
     name: CV
     link: /files/cv/Xavier_Thomas_CV_Fa2026.pdf
-  - icon: "fas fa-envelope"
+  - icon: "i-fa6-solid:envelope"
     name: Email
     link: "mailto:xavierohan1@gmail.com"
-  - icon: "fab fa-github"
+  - icon: "i-fa6-brands:github"
     name: GitHub
     link: https://github.com/xavierohan
-  - icon: "fab fa-linkedin"
+  - icon: "i-fa6-brands:linkedin"
     name: LinkedIn
     link: https://www.linkedin.com/in/xavierohan
   - icon: "i-simple-icons:googlescholar"
@@ -48,62 +48,62 @@ Recently, I've been focused on finding where these models fail and fixing them. 
   <div class="news-panel-scroll" tabindex="0" role="region" aria-label="News updates">
     <article class="news-entry">
       <time class="news-date" datetime="2026-07">Jul 2026</time>
-      <span class="news-tag news-tag--paper"><i class="fas fa-file-alt"></i> Paper</span>
+      <span class="news-tag news-tag--paper"><i class="i-fa6-solid:file-lines"></i> Paper</span>
       <p class="news-body"><a href="https://xthomasbu.github.io/visual_invariance/" class="news-emphasis">Semantic Richness or Geometric Reasoning? The Fragility of VLM's Visual Invariance</a> accepted to COLM 2026.</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2026-06">Jun 2026</time>
-      <span class="news-tag news-tag--paper"><i class="fas fa-file-alt"></i> Paper</span>
+      <span class="news-tag news-tag--paper"><i class="i-fa6-solid:file-lines"></i> Paper</span>
       <p class="news-body"><a href="https://xthomasbu.github.io/video-gen-evals/" class="news-emphasis">Generative Action Tell-Tales: Assessing human motion in synthesized videos</a> accepted to ECCV 2026.</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2026-04">Apr 2026</time>
-      <span class="news-tag news-tag--talk"><i class="fas fa-comment-alt"></i> Talk</span>
+      <span class="news-tag news-tag--talk"><i class="i-fa6-solid:message"></i> Talk</span>
       <p class="news-body">Presented <a href="https://xthomasbu.github.io/video-gen-evals/" class="news-emphasis">Generative Action Tell-Tales: Assessing human motion in synthesized videos</a> at the <a href="https://mlcollective.org/dlct/">ML Collective DLCT reading group</a>.</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2026-03">Mar 2026</time>
-      <span class="news-tag news-tag--oral"><i class="fas fa-microphone-alt"></i> Oral</span>
+      <span class="news-tag news-tag--oral"><i class="i-fa6-solid:microphone-lines"></i> Oral</span>
       <p class="news-body"><a href="https://xthomasbu.github.io/video-gen-evals/" class="news-emphasis">Generative Action Tell-Tales: Assessing human motion in synthesized videos</a> accepted as an oral at VGBE and PhysHuman workshops, CVPR 2026.</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2026-02">Feb 2026</time>
-      <span class="news-tag news-tag--paper"><i class="fas fa-file-alt"></i> Paper</span>
+      <span class="news-tag news-tag--paper"><i class="i-fa6-solid:file-lines"></i> Paper</span>
       <p class="news-body"><a href="https://cskyl.github.io/MMA-Bench/" class="news-emphasis">Some Modalities are More Equal Than Others: Decoding and Architecting Multimodal Integration in MLLMs</a> accepted to CVPR 2026 Findings.</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2025-11">Nov 2025</time>
-      <span class="news-tag news-tag--talk"><i class="fas fa-comment-alt"></i> Talk</span>
+      <span class="news-tag news-tag--talk"><i class="i-fa6-solid:message"></i> Talk</span>
       <p class="news-body">Presented <a href="https://xthomasbu.github.io/video-gen-evals/" class="news-emphasis">Generative Action Tell-Tales: Assessing human motion in synthesized videos</a> at <a href="https://necv2025.github.io/">NECV 2025</a> (oral).</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2025-09">Sep 2025</time>
-      <span class="news-tag news-tag--milestone"><i class="fas fa-graduation-cap"></i> PhD</span>
+      <span class="news-tag news-tag--milestone"><i class="i-fa6-solid:graduation-cap"></i> PhD</span>
       <p class="news-body">Started my PhD at Boston University, advised by <a href="https://deeptigp.github.io">Prof. Deepti Ghadiyaram</a>.</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2025-06">Jun 2025</time>
-      <span class="news-tag news-tag--milestone"><i class="fas fa-chalkboard-teacher"></i> Mentor</span>
+      <span class="news-tag news-tag--milestone"><i class="i-fa6-solid:chalkboard-user"></i> Mentor</span>
       <p class="news-body">Mentoring a high school student in the <a href="https://www.bu.edu/summer/high-school-programs/rise-internship-practicum/">BU RISE Research Internship Program</a>.</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2025-06">Jun 2025</time>
-      <span class="news-tag news-tag--paper"><i class="fas fa-file-alt"></i> Paper</span>
+      <span class="news-tag news-tag--paper"><i class="i-fa6-solid:file-lines"></i> Paper</span>
       <p class="news-body"><a href="https://xthomasbu.github.io/GUIDE/" class="news-emphasis">What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization</a> and <a href="https://revelio-diffusion.github.io/revelio/" class="news-emphasis">Revelio: Interpreting and leveraging semantic information in diffusion models</a> accepted at ICCV 2025.</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2025-05">May 2025</time>
-      <span class="news-tag news-tag--paper"><i class="fas fa-file-alt"></i> Paper</span>
+      <span class="news-tag news-tag--paper"><i class="i-fa6-solid:file-lines"></i> Paper</span>
       <p class="news-body"><a href="https://xthomasbu.github.io/GUIDE/" class="news-emphasis">What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization</a> accepted at the VisCon Workshop, CVPR 2025.</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2025-04">Apr 2025</time>
-      <span class="news-tag news-tag--oral"><i class="fas fa-microphone-alt"></i> Oral</span>
+      <span class="news-tag news-tag--oral"><i class="i-fa6-solid:microphone-lines"></i> Oral</span>
       <p class="news-body"><a href="https://ketansuhaas.github.io/scope-diffusers" class="news-emphasis">Progressive Prompt Detailing for Improved Alignment in Text-to-Image Generative Models</a> accepted as an oral at the AI4CC Workshop, CVPR 2025.</p>
     </article>
     <article class="news-entry">
       <time class="news-date" datetime="2025-03">Mar 2025</time>
-      <span class="news-tag news-tag--oral"><i class="fas fa-microphone-alt"></i> Oral</span>
+      <span class="news-tag news-tag--oral"><i class="i-fa6-solid:microphone-lines"></i> Oral</span>
       <p class="news-body"><a href="https://revelio-diffusion.github.io/revelio/" class="news-emphasis">Revelio: Interpreting and leveraging semantic information in diffusion models</a> accepted as an oral at the MIV Workshop, CVPR 2025.</p>
     </article>
   </div>
@@ -144,8 +144,8 @@ Recently, I've been focused on finding where these models fail and fixing them. 
         <span class="pub-badge pub-type">Under Review</span>
       </div>
       <div class="publication-links">
-        <a href="https://xthomasbu.github.io/ReGAIN/" class="pub-link"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a>
-        <a href="https://arxiv.org/abs/2612.03034" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://xthomasbu.github.io/ReGAIN/" class="pub-link"><i class="i-fa6-solid:globe" aria-hidden="true"></i> Webpage</a>
+        <a href="https://arxiv.org/abs/2612.03034" class="pub-link"><i class="i-fa6-solid:file-pdf" aria-hidden="true"></i> Paper</a>
       </div>
     </div>
   </div>
@@ -163,8 +163,8 @@ Recently, I've been focused on finding where these models fail and fixing them. 
         <span class="pub-badge pub-year">2026</span>
       </div>
       <div class="publication-links">
-        <a href="https://xthomasbu.github.io/visual_invariance/" class="pub-link"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a>
-        <a href="https://arxiv.org/abs/2604.01848" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://xthomasbu.github.io/visual_invariance/" class="pub-link"><i class="i-fa6-solid:globe" aria-hidden="true"></i> Webpage</a>
+        <a href="https://arxiv.org/abs/2604.01848" class="pub-link"><i class="i-fa6-solid:file-pdf" aria-hidden="true"></i> Paper</a>
       </div>
     </div>
   </div>
@@ -184,11 +184,11 @@ Recently, I've been focused on finding where these models fail and fixing them. 
         <span class="pub-badge pub-venue pub-venue--cvpr">CVPR</span>
         <span class="pub-badge pub-workshop">VGBE Workshop</span>
         <span class="pub-badge pub-year">2026</span>
-        <span class="pub-badge pub-oral"><i class="fas fa-microphone" aria-hidden="true"></i> Oral</span>
+        <span class="pub-badge pub-oral"><i class="i-fa6-solid:microphone" aria-hidden="true"></i> Oral</span>
       </div>
       <div class="publication-links">
-        <a href="https://xthomasbu.github.io/video-gen-evals/" class="pub-link"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a>
-        <a href="https://arxiv.org/abs/2512.01803" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://xthomasbu.github.io/video-gen-evals/" class="pub-link"><i class="i-fa6-solid:globe" aria-hidden="true"></i> Webpage</a>
+        <a href="https://arxiv.org/abs/2512.01803" class="pub-link"><i class="i-fa6-solid:file-pdf" aria-hidden="true"></i> Paper</a>
       </div>
     </div>
   </div>
@@ -209,11 +209,11 @@ Recently, I've been focused on finding where these models fail and fixing them. 
         <span class="pub-badge pub-venue pub-venue--cvpr">CVPR</span>
         <span class="pub-badge pub-workshop">Sight and Sound Workshop</span>
         <span class="pub-badge pub-year">2026</span>
-        <span class="pub-badge pub-oral"><i class="fas fa-microphone" aria-hidden="true"></i> Oral</span>
+        <span class="pub-badge pub-oral"><i class="i-fa6-solid:microphone" aria-hidden="true"></i> Oral</span>
       </div>
       <div class="publication-links">
-        <a href="https://cskyl.github.io/MMA-Bench/" class="pub-link"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a>
-        <a href="https://arxiv.org/abs/2511.22826" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://cskyl.github.io/MMA-Bench/" class="pub-link"><i class="i-fa6-solid:globe" aria-hidden="true"></i> Webpage</a>
+        <a href="https://arxiv.org/abs/2511.22826" class="pub-link"><i class="i-fa6-solid:file-pdf" aria-hidden="true"></i> Paper</a>
       </div>
     </div>
   </div>
@@ -232,9 +232,9 @@ Recently, I've been focused on finding where these models fail and fixing them. 
         <span class="pub-badge pub-year">2025</span>
       </div>
       <div class="publication-links">
-        <a href="https://xthomasbu.github.io/GUIDE/" class="pub-link"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a>
-        <a href="https://arxiv.org/abs/2503.06698" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
-        <a href="https://github.com/XThomasBU/GUIDE" class="pub-link"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+        <a href="https://xthomasbu.github.io/GUIDE/" class="pub-link"><i class="i-fa6-solid:globe" aria-hidden="true"></i> Webpage</a>
+        <a href="https://arxiv.org/abs/2503.06698" class="pub-link"><i class="i-fa6-solid:file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://github.com/XThomasBU/GUIDE" class="pub-link"><i class="i-fa6-brands:github" aria-hidden="true"></i> Code</a>
       </div>
     </div>
   </div>
@@ -254,12 +254,12 @@ Recently, I've been focused on finding where these models fail and fixing them. 
         <span class="pub-badge pub-venue pub-venue--cvpr">CVPR</span>
         <span class="pub-badge pub-workshop">MIV Workshop</span>
         <span class="pub-badge pub-year">2025</span>
-        <span class="pub-badge pub-oral"><i class="fas fa-microphone" aria-hidden="true"></i> Oral</span>
+        <span class="pub-badge pub-oral"><i class="i-fa6-solid:microphone" aria-hidden="true"></i> Oral</span>
       </div>
       <div class="publication-links">
-        <a href="https://revelio-diffusion.github.io/revelio/" class="pub-link"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a>
-        <a href="https://www.arxiv.org/abs/2411.16725" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
-        <a href="https://github.com/revelio-diffusion/revelio" class="pub-link"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+        <a href="https://revelio-diffusion.github.io/revelio/" class="pub-link"><i class="i-fa6-solid:globe" aria-hidden="true"></i> Webpage</a>
+        <a href="https://www.arxiv.org/abs/2411.16725" class="pub-link"><i class="i-fa6-solid:file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://github.com/revelio-diffusion/revelio" class="pub-link"><i class="i-fa6-brands:github" aria-hidden="true"></i> Code</a>
       </div>
     </div>
   </div>
@@ -276,12 +276,12 @@ Recently, I've been focused on finding where these models fail and fixing them. 
         <span class="pub-badge pub-venue pub-venue--cvpr">CVPR</span>
         <span class="pub-badge pub-workshop">AI4CC Workshop</span>
         <span class="pub-badge pub-year">2025</span>
-        <span class="pub-badge pub-oral"><i class="fas fa-microphone" aria-hidden="true"></i> Oral</span>
+        <span class="pub-badge pub-oral"><i class="i-fa6-solid:microphone" aria-hidden="true"></i> Oral</span>
       </div>
       <div class="publication-links">
-        <a href="https://ketansuhaas.github.io/scope-diffusers" class="pub-link"><i class="fas fa-globe" aria-hidden="true"></i> Webpage</a>
-        <a href="https://arxiv.org/abs/2503.17794" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
-        <a href="https://github.com/Ketansuhaas/scope-diffusers" class="pub-link"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+        <a href="https://ketansuhaas.github.io/scope-diffusers" class="pub-link"><i class="i-fa6-solid:globe" aria-hidden="true"></i> Webpage</a>
+        <a href="https://arxiv.org/abs/2503.17794" class="pub-link"><i class="i-fa6-solid:file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://github.com/Ketansuhaas/scope-diffusers" class="pub-link"><i class="i-fa6-brands:github" aria-hidden="true"></i> Code</a>
       </div>
     </div>
   </div>
@@ -300,8 +300,8 @@ Recently, I've been focused on finding where these models fail and fixing them. 
         <span class="pub-badge pub-year">2022</span>
       </div>
       <div class="publication-links">
-        <a href="https://arxiv.org/abs/2205.10370" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
-        <a href="https://github.com/serre-lab/diversity_vs_recognizability" class="pub-link"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+        <a href="https://arxiv.org/abs/2205.10370" class="pub-link"><i class="i-fa6-solid:file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://github.com/serre-lab/diversity_vs_recognizability" class="pub-link"><i class="i-fa6-brands:github" aria-hidden="true"></i> Code</a>
       </div>
     </div>
   </div>
@@ -319,7 +319,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
         <span class="pub-badge pub-year">2022</span>
       </div>
       <div class="publication-links">
-        <a href="https://arxiv.org/abs/2212.11109" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://arxiv.org/abs/2212.11109" class="pub-link"><i class="i-fa6-solid:file-pdf" aria-hidden="true"></i> Paper</a>
       </div>
     </div>
   </div>
@@ -338,8 +338,8 @@ Recently, I've been focused on finding where these models fail and fixing them. 
         <span class="pub-badge pub-year">2021</span>
       </div>
       <div class="publication-links">
-        <a href="https://arxiv.org/abs/2112.04766" class="pub-link"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>
-        <a href="https://github.com/xavierohan/AdaClust_DomainBed" class="pub-link"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+        <a href="https://arxiv.org/abs/2112.04766" class="pub-link"><i class="i-fa6-solid:file-pdf" aria-hidden="true"></i> Paper</a>
+        <a href="https://github.com/xavierohan/AdaClust_DomainBed" class="pub-link"><i class="i-fa6-brands:github" aria-hidden="true"></i> Code</a>
       </div>
     </div>
   </div>

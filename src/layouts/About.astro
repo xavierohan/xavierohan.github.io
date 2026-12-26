@@ -17,29 +17,17 @@ export interface Props {
 const { name, subname, avatar, socials } = Astro.props.frontmatter;
 ---
 
-<!-- Add Font Awesome CDN in the head -->
 <Layout class="about" title={`About - ${SITE.title}`}>
-  <head>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-    />
-  </head>
-
-  <div class="flex items-end justify-between mb-8">
-    <div>
-      <h1>
-        {name}
-        {subname && <span text="base c-light">{subname}</span>}
-      </h1>
-      <Links socials={socials} />
-    </div>
+  <div class="about-header mb-8">
+    <h1 class="about-name">
+      {name}
+      {subname && <span text="base c-light">{subname}</span>}
+    </h1>
+    <div class="about-links"><Links socials={socials} /></div>
     {
       avatar && (
-        <div
-          class="p-0.5 mb-1 border border-c/30 rounded-lg overflow-hidden"
-        >
-          <FlipImage class="w-24 h-24" src={avatar} alt="avatar" />
+        <div class="about-avatar p-0.5 border border-c/30 rounded-lg overflow-hidden">
+          <FlipImage class="w-24 h-24 lt-sm:w-16 lt-sm:h-16" src={avatar} alt="avatar" />
         </div>
       )
     }
@@ -47,10 +35,3 @@ const { name, subname, avatar, socials } = Astro.props.frontmatter;
 
   <slot />
 </Layout>
-
-<script>
-  import mediumZoom from "medium-zoom";
-
-  const zoom = mediumZoom();
-  zoom.attach(":not(a) > img:not(.no-zoom)");
-</script>

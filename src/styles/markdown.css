@@ -296,12 +296,18 @@ html.dark .prose .news-body {
 
 @media (max-width: 640px) {
   .prose .news-entry {
-    grid-template-columns: 4.5rem auto 1fr;
-    gap: 0 0.6rem;
+    grid-template-columns: auto auto 1fr;
+    gap: 0.3rem 0.6rem;
+    align-items: center;
+    padding: 0.85rem 0;
+  }
+
+  .prose .news-entry .news-body {
+    grid-column: 1 / -1;
   }
 
   .prose .news-panel-scroll {
-    max-height: 14rem;
+    max-height: 22rem;
   }
 
   .prose .news-tag {
@@ -566,10 +572,8 @@ html:not(.dark) .prose div[class*="language-"] pre[data-theme="dark"] {
 .prose .experience-item {
   @apply flex py-6 space-x-6;
   border-bottom: 1px solid rgba(0, 0, 0, 0.02);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  animation: fadeInUp 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-  opacity: 0;
-  will-change: transform, opacity;
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: fadeInUp 0.35s ease-out both;
 }
 
 html.dark .prose .experience-item {
@@ -598,6 +602,13 @@ html.dark .prose .experience-item:hover {
   width: 100%;
   height: 100%;
   margin: 0;
+}
+
+@media (max-width: 640px) {
+  /* smaller logos on phones so the text gets the width */
+  .prose .experience-item { --tw-space-x-reverse: 0; }
+  .prose .experience-item > :not([hidden]) ~ :not([hidden]) { margin-left: 0.9rem !important; }
+  .prose .experience-image { width: 2.6rem; height: 2.6rem; padding: 0.1rem; }
 }
 
 .prose .experience-content {
@@ -642,6 +653,8 @@ html.dark .prose .experience-item:hover {
 
 .prose .experience-date-inline {
   @apply text-c-lighter font-normal;
+  white-space: nowrap;
+  display: inline-block;
   font-size: 0.9em;
   letter-spacing: -0.005em;
   margin-left: 0.5rem;
@@ -703,10 +716,8 @@ html.dark .prose .experience-advisor {
 .prose .publication-item {
   @apply flex py-7 space-x-6;
   border-bottom: 1px solid rgba(0, 0, 0, 0.02);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  animation: fadeInUp 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-  opacity: 0;
-  will-change: transform, opacity;
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: fadeInUp 0.35s ease-out both;
 }
 
 html.dark .prose .publication-item {
@@ -812,21 +823,6 @@ html.dark .prose a.writing-item { border-color: rgba(255, 255, 255, 0.08); }
 .prose a.writing-item:hover .writing-arrow { transform: translate(2px, -2px); }
 .prose .writing-blurb { @apply text-c-light; margin: 0.35rem 0 0; font-size: 0.9em; }
 .prose a.writing-more { display: inline-block; margin-top: 1.75rem; font-size: 0.9em; }
-
-/* mentors list: names read as acknowledgements, not navigation */
-.prose .acknowledgements a {
-  color: inherit;
-  font-size: inherit;
-  text-decoration: underline;
-  text-decoration-color: rgba(127, 127, 127, 0.35);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-}
-.prose .acknowledgements a:hover {
-  @apply text-c-active;
-  text-decoration-color: currentColor;
-  opacity: 1;
-}
 
 /* collapsible "recent work" in the intro */
 .prose details.recent-work { margin: 0.4rem 0 1.25rem !important; padding: 0 !important; }
@@ -1306,7 +1302,7 @@ html.dark .prose .pub-year-group-line {
 @keyframes fadeInUp {
   from {
     opacity: 0;
-    transform: translateY(12px);
+    transform: translateY(4px);
   }
   to {
     opacity: 1;
@@ -1423,4 +1419,8 @@ html.dark .prose .webpage-embed-wrapper {
 .prose .webpage-embed-iframe {
   @apply w-full h-full border-0;
   display: block;
+}
+/* no entrance animations for people who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .prose .experience-item, .prose .publication-item, .about .prose h1 { animation: none !important; }
 }
