@@ -6,8 +6,8 @@ export const Navbar: Component<{
   activePage?: string;
   hasToc?: boolean;
 }> = (props) => {
-  const isDark = false
-  const setDark = false
+  // light by default; the toggle remembers the visitor's choice
+  const [isDark, setDark] = useDark({ initialValue: "light" });
   const [isFixed, setIsFixed] = createSignal(false);
   const [isVisible, setIsVisible] = createSignal(false);
 
@@ -63,9 +63,15 @@ export const Navbar: Component<{
           <span i-uil:search />
         </a> */}
 
-        {/* <button nav-item title="Toggle dark" onClick={() => setDark(!isDark())}>
-          <div i="carbon-sun dark:carbon-moon" />
-        </button> */}
+        <button
+          nav-item
+          class="!bg-transparent !border-0 cursor-pointer p-0"
+          title={isDark() ? "Switch to light mode" : "Switch to dark mode"}
+          aria-label="Toggle dark mode"
+          onClick={() => setDark(!isDark())}
+        >
+          <div i="carbon-sun dark:carbon-moon" class="text-lg" />
+        </button>
 
         {props.hasToc && <ToggleToc />}
       </nav>
