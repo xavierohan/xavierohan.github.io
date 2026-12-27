@@ -1,13 +1,22 @@
 import { onMount, createEffect, createSignal, type Component } from "solid-js";
-import { useScroll, useDark } from "solidjs-use";
+import { useScroll } from "solidjs-use";
 import ToggleToc from "@components/ToggleToc";
 
 export const Navbar: Component<{
   activePage?: string;
   hasToc?: boolean;
 }> = (props) => {
-  // light by default; the toggle remembers the visitor's choice
-  const [isDark, setDark] = useDark({ initialValue: "light" });
+  // always light by default. Dark only lasts while browsing this tab
+  // (sessionStorage), so every new visit starts light again.
+  const [isDark, setIsDark] = createSignal(
+    typeof document !== "undefined" && document.documentElement.classList.contains("dark")
+  );
+  const setDark = (dark: boolean) => {
+    setIsDark(dark);
+    document.documentElement.classList.toggle("dark", dark);
+    if (dark) sessionStorage.setItem("theme", "dark");
+    else sessionStorage.removeItem("theme");
+  };
   const [isFixed, setIsFixed] = createSignal(false);
   const [isVisible, setIsVisible] = createSignal(false);
 

@@ -62,12 +62,10 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
     <script>
       (function () {
-        // const prefersDark =
-        //   window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-        const prefersDark = false
-        const setting = localStorage.getItem("solidjs-use-color-scheme") || "auto";
-        if (setting === "dark" || (prefersDark && setting !== "light"))
-          document.documentElement.classList.toggle("dark", true);
+        // light by default; dark only if toggled earlier in this same tab
+        localStorage.removeItem("solidjs-use-color-scheme"); // clear the old remembered choice
+        if (sessionStorage.getItem("theme") === "dark")
+          document.documentElement.classList.add("dark");
       })();
     </script>
   </head>
