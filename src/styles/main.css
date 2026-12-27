@@ -9,6 +9,11 @@ body {
   @apply h-full m-0 p-0;
 }
 
+html {
+  background-color: #ffffff;
+}
+
 html.dark {
-  background-color: var(--theme-bg); /* base color; gradient applied in global.css */
+  color-scheme: dark;
+  background-color: #141414;
 }

@@ -604,7 +604,15 @@ html.dark .prose .experience-item:hover {
   margin: 0;
 }
 
+/* dark mode: many logos are black-on-transparent, so give them a soft light tile */
+html.dark .prose .experience-image {
+  background: #ececea;
+  border-radius: 0.6rem;
+  padding: 0.45rem;
+}
+
 @media (max-width: 640px) {
+  html.dark .prose .experience-image { padding: 0.25rem; border-radius: 0.45rem; }
   /* smaller logos on phones so the text gets the width */
   .prose .experience-item { --tw-space-x-reverse: 0; }
   .prose .experience-item > :not([hidden]) ~ :not([hidden]) { margin-left: 0.9rem !important; }
@@ -741,7 +749,11 @@ html.dark .prose .publication-item:hover {
 }
 
 html.dark .prose .publication-image {
-  @apply bg-gray-700;
+  background: transparent;
+}
+
+html.dark .prose .publication-image img {
+  filter: brightness(0.88);
 }
 
 .prose .publication-image img {
