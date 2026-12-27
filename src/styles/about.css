@@ -97,3 +97,46 @@
   .about-header .about-avatar { align-self: center; margin-bottom: 0; }
   .about .prose .about-header h1 { margin-bottom: 0.75rem; }
 }
+
+/* small note on hover / tap / keyboard focus of "(Rohan)" */
+.about .prose .about-subname[data-note] {
+  position: relative;
+  display: inline-block;
+  z-index: 20; /* always above the link buttons, so the note never slips behind them */
+  cursor: default;
+  outline: none;
+  /* muted via colour, not opacity, so the note itself stays solid */
+  opacity: 1;
+  color: color-mix(in srgb, currentColor 75%, transparent);
+}
+.about .prose .about-subname[data-note]::after {
+  content: attr(data-note);
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  z-index: 20;
+  padding: 0.4rem 0.7rem;
+  border-radius: 0.5rem;
+  background: #111827;
+  color: #fff;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  letter-spacing: 0;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+.about .prose .about-subname[data-note]:hover::after,
+.about .prose .about-subname[data-note]:focus::after {
+  opacity: 1;
+}
+.about .prose .about-subname[data-note]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+html.dark .about .prose .about-subname[data-note]::after {
+  background: #f3f4f6;
+  color: #111827;
+}

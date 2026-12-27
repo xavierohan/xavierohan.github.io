@@ -9,19 +9,20 @@ export interface Props {
   frontmatter: {
     name: string;
     subname?: string;
+    subnote?: string;
     avatar?: string;
     socials: SocialItem[];
   };
 }
 
-const { name, subname, avatar, socials } = Astro.props.frontmatter;
+const { name, subname, subnote, avatar, socials } = Astro.props.frontmatter;
 ---
 
 <Layout class="about" title={`About - ${SITE.title}`}>
   <div class="about-header mb-8">
     <h1 class="about-name">
       {name}
-      {subname && <span text="base c-light">{subname}</span>}
+      {subname && <span class="about-subname" text="base c-light" data-note={subnote} tabindex={subnote ? 0 : undefined}>{subname}</span>}
     </h1>
     <div class="about-links"><Links socials={socials} /></div>
     {

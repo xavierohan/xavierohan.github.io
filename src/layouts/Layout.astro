@@ -94,10 +94,10 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
         try {
           await navigator.clipboard.writeText(email);
           if (toast) {
-            toast.textContent = `Email copied: ${email}`;
+            toast.textContent = "Email copied! Looking forward to hearing from you.";
             toast.classList.add("show");
             window.clearTimeout(toastTimer);
-            toastTimer = window.setTimeout(() => toast.classList.remove("show"), 2200);
+            toastTimer = window.setTimeout(() => toast.classList.remove("show"), 2800);
           }
         } catch {
           window.location.href = a.href;

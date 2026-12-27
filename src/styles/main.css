@@ -27,6 +27,7 @@ html.theme-fade * {
 /* "email copied" note */
 .copy-toast {
   position: fixed; left: 50%; bottom: 1.5rem; z-index: 50;
+  width: max-content; max-width: calc(100vw - 2rem); text-align: center;
   transform: translate(-50%, 10px); opacity: 0; pointer-events: none;
   padding: 0.55rem 1rem; border-radius: 0.6rem;
   background: #111827; color: #fff; font-size: 0.85rem;

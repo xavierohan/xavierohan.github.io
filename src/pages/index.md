@@ -2,6 +2,7 @@
 layout: ../layouts/About.astro
 name: Xavier Thomas
 subname: (Rohan)
+subnote: Friends and family call me Rohan
 avatar: img/my_imgs/prof_pic.jpg
 socials:
   - icon: "i-fa6-solid:file-pdf"
