@@ -1496,3 +1496,16 @@ html.dark .prose .section-quip {
 .prose .misc-reach:hover { background: rgba(0, 0, 0, 0.04); border-color: rgba(0, 0, 0, 0.2); opacity: 1; }
 html.dark .prose .misc-reach { border-color: rgba(255, 255, 255, 0.16); }
 html.dark .prose .misc-reach:hover { background: rgba(255, 255, 255, 0.06); }
+
+/* clickable paper doodles */
+.prose a.publication-thumb {
+  display: block;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.prose a.publication-thumb:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+html.dark .prose a.publication-thumb:hover { box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4); }
+

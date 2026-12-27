@@ -13,7 +13,11 @@ export const Navbar: Component<{
   );
   const setDark = (dark: boolean) => {
     setIsDark(dark);
-    document.documentElement.classList.toggle("dark", dark);
+    // brief colour fade instead of a hard snap
+    const root = document.documentElement;
+    root.classList.add("theme-fade");
+    root.classList.toggle("dark", dark);
+    window.setTimeout(() => root.classList.remove("theme-fade"), 350);
     if (dark) sessionStorage.setItem("theme", "dark");
     else sessionStorage.removeItem("theme");
   };

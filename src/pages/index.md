@@ -38,7 +38,6 @@ Before BU, I worked with the Content and User Understanding team at ShareChat. A
 Recently, I've been focused on finding where these models fail and fixing them. In [ReGAIN](https://xthomasbu.github.io/ReGAIN/), we found that multimodal LLMs forget the temporal structure their own vision encoders capture, and recovered it with label-free post-training. We also showed that the spatial reasoning of vision-language models collapses without familiar semantic cues ([Semantic Richness or Geometric Reasoning?](https://xthomasbu.github.io/visual_invariance/), COLM 2026), and built a video generation metric that catches broken human motion ([Generative Action Tell-Tales](https://xthomasbu.github.io/video-gen-evals/), ECCV 2026). Earlier, I looked inside diffusion models to understand what their features capture and how to put them to use ([Revelio](https://revelio-diffusion.github.io/revelio/), ICCV 2025; [GUIDE](https://xthomasbu.github.io/GUIDE/), ICCV 2025).
 
 </details>
- 
 
 ---
 
@@ -140,7 +139,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 <div class="section-container">
 <div class="pub-year-group"><span class="pub-year-group-label">2026</span><span class="pub-year-group-line"></span></div>
 <div class="publication-item has-thumb">
-  <div class="publication-thumb"><img src="/img/pubs/regain.png" alt="Stick-figure doodle: a jump in a film strip and its frame-by-frame similarity grid" loading="lazy" width="240" height="180"></div>
+  <a class="publication-thumb" href="https://xthomasbu.github.io/ReGAIN/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/img/pubs/regain.png" alt="Stick-figure doodle: a jump in a film strip and its frame-by-frame similarity grid" loading="lazy" width="240" height="180"></a>
   <div class="publication-content">
     <div class="publication-title"><a href="https://xthomasbu.github.io/ReGAIN/" target="_blank" rel="noopener noreferrer">Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> In MLLMs, the vision encoder captures the order of events in a video, but the language model partly forgets it. ReGAIN is a label-free post-training framework that recovers it using only the model's own vision encoder. It improves temporal reasoning across six MLLMs, by up to 7.2% on TimeBlind.</p>
@@ -158,7 +157,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 </div>
 
 <div class="publication-item has-thumb">
-  <div class="publication-thumb"><img src="/img/pubs/invariance.png" alt="Stick-figure doodle: a familiar figure and an unfamiliar glyph, each rotated" loading="lazy" width="240" height="180"></div>
+  <a class="publication-thumb" href="https://xthomasbu.github.io/visual_invariance/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/img/pubs/invariance.png" alt="Stick-figure doodle: a familiar figure and an unfamiliar glyph, each rotated" loading="lazy" width="240" height="180"></a>
   <div class="publication-content">
     <div class="publication-title"><a href="https://xthomasbu.github.io/visual_invariance/" target="_blank" rel="noopener noreferrer">Semantic Richness or Geometric Reasoning? The Fragility of VLM’s Visual Invariance</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> Humans can tell whether two shapes are the same under rotation or scale, even without recognizing what the object is. Leading vision language models cannot. They need a familiar visual context to reason spatially.</p>
@@ -177,7 +176,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 </div>
 
 <div class="publication-item has-thumb">
-  <div class="publication-thumb"><img src="/img/pubs/telltales.png" alt="Stick-figure doodle: a real jumping jack next to a generated one with broken limbs" loading="lazy" width="240" height="180"></div>
+  <a class="publication-thumb" href="https://xthomasbu.github.io/video-gen-evals/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/img/pubs/telltales.png" alt="Stick-figure doodle: a real jumping jack next to a generated one with broken limbs" loading="lazy" width="240" height="180"></a>
   <div class="publication-content">
     <div class="publication-title"><a href="https://xthomasbu.github.io/video-gen-evals/" target="_blank" rel="noopener noreferrer">Generative Action Tell-Tales: Assessing human motion in synthesized videos</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> Humans can immediately spot a generated video where the action is wrong or the movement looks off. AI metrics give it a perfect score anyway. We build a metric grounded in how real people move so that bad motion actually gets flagged.</p>
@@ -201,7 +200,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 </div>
 
 <div class="publication-item has-thumb">
-  <div class="publication-thumb"><img src="/img/pubs/mma.png" alt="Stick-figure doodle: a video of a bell while the audio says woof" loading="lazy" width="240" height="180"></div>
+  <a class="publication-thumb" href="https://cskyl.github.io/MMA-Bench/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/img/pubs/mma.png" alt="Stick-figure doodle: a video of a bell while the audio says woof" loading="lazy" width="240" height="180"></a>
   <div class="publication-content">
     <div class="publication-title"><a href="https://cskyl.github.io/MMA-Bench/" target="_blank" rel="noopener noreferrer">Some Modalities are More Equal Than Others: Decoding and Architecting Multimodal Integration in MLLMs</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> If you ask what you hear in a video, people listen. Ask what you see, and they look. Multimodal models often don't make that distinction. We put audio, video, and text in direct conflict and train models to answer from the sense the question actually asks about.</p>
@@ -227,7 +226,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 
 <div class="pub-year-group"><span class="pub-year-group-label">2025</span><span class="pub-year-group-line"></span></div>
 <div class="publication-item has-thumb">
-  <div class="publication-thumb"><img src="/img/pubs/guide.png" alt="Doodle: a tree drawn as a photo, a sketch and a cartoon, which a diffusion model sorts into separate clusters" loading="lazy" width="240" height="180"></div>
+  <a class="publication-thumb" href="https://xthomasbu.github.io/GUIDE/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/img/pubs/guide.png" alt="Doodle: a tree drawn as a photo, a sketch and a cartoon, which a diffusion model sorts into separate clusters" loading="lazy" width="240" height="180"></a>
   <div class="publication-content">
     <div class="publication-title"><a href="https://xthomasbu.github.io/GUIDE/" target="_blank" rel="noopener noreferrer">What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> We recognize a dog whether it is a photo, cartoon, sketch, or painting. Classifiers often fail when the visual style shifts. Diffusion model features naturally group images by style without any labels, and plugging them into a classifier improves generalization to new visual styles.</p>
@@ -247,7 +246,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 </div>
 
 <div class="publication-item has-thumb">
-  <div class="publication-thumb"><img src="/img/pubs/revelio.png" alt="Doodle: a sparse autoencoder whose neurons light up for a dog and for stripes" loading="lazy" width="240" height="180"></div>
+  <a class="publication-thumb" href="https://revelio-diffusion.github.io/revelio/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/img/pubs/revelio.png" alt="Doodle: a sparse autoencoder whose neurons light up for a dog and for stripes" loading="lazy" width="240" height="180"></a>
   <div class="publication-content">
     <div class="publication-title"><a href="https://revelio-diffusion.github.io/revelio/" target="_blank" rel="noopener noreferrer">Revelio: Interpreting and leveraging semantic information in diffusion models</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> Generative models produce rich, detailed images, but what do they actually understand internally? We open them up, find that they encode meaningful visual concepts in specific layers, and show those internal representations are useful for other vision tasks.</p>
@@ -272,7 +271,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 </div>
 
 <div class="publication-item has-thumb">
-  <div class="publication-thumb"><img src="/img/pubs/scope.png" alt="Doodle: a scene filled in from a park to a tree to a kid" loading="lazy" width="240" height="180"></div>
+  <a class="publication-thumb" href="https://ketansuhaas.github.io/scope-diffusers" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/img/pubs/scope.png" alt="Doodle: a scene filled in from a park to a tree to a kid" loading="lazy" width="240" height="180"></a>
   <div class="publication-content">
     <div class="publication-title"><a href="https://ketansuhaas.github.io/scope-diffusers" target="_blank" rel="noopener noreferrer">Progressive Prompt Detailing for Improved Alignment in Text-to-Image Generative Models</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> A painter sketches the scene first, then fills in objects, then texture. Text to image models try to do all of that from a single prompt at once. We split the prompt into those same steps and feed them in progressively during generation, so the output actually matches the description.</p>
@@ -295,7 +294,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 
 <div class="pub-year-group"><span class="pub-year-group-label">2022</span><span class="pub-year-group-line"></span></div>
 <div class="publication-item has-thumb">
-  <div class="publication-thumb"><img src="/img/pubs/divrec.png" alt="Doodle: the diversity versus recognizability map with sample boxes" loading="lazy" width="240" height="180"></div>
+  <a class="publication-thumb" href="https://arxiv.org/abs/2205.10370" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/img/pubs/divrec.png" alt="Doodle: the diversity versus recognizability map with sample boxes" loading="lazy" width="240" height="180"></a>
   <div class="publication-content">
     <div class="publication-title"><a href="https://arxiv.org/abs/2205.10370" target="_blank" rel="noopener noreferrer">Diversity vs. Recognizability: Human-like generalization in one-shot generative models</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> Given one handwritten character, people draw new versions that are still recognizable but not identical. Existing metrics for generative models miss this balance entirely. We measure recognizability and diversity as separate axes and test how closely models match what humans actually produce.</p>
@@ -314,7 +313,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 </div>
 
 <div class="publication-item has-thumb">
-  <div class="publication-thumb"><img src="/img/pubs/mavic.png" alt="Doodle: picking which of three videos to caption" loading="lazy" width="240" height="180"></div>
+  <a class="publication-thumb" href="https://arxiv.org/abs/2212.11109" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/img/pubs/mavic.png" alt="Doodle: picking which of three videos to caption" loading="lazy" width="240" height="180"></a>
   <div class="publication-content">
     <div class="publication-title"><a href="https://arxiv.org/abs/2212.11109" target="_blank" rel="noopener noreferrer">MAViC: Multimodal Active Learning for Video Captioning</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> Training a video captioning model requires a human written caption for every clip, which is expensive. We rank which unlabeled videos are most worth annotating, so the model learns faster with fewer labels.</p>
@@ -333,7 +332,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 
 <div class="pub-year-group"><span class="pub-year-group-label">2021</span><span class="pub-year-group-line"></span></div>
 <div class="publication-item has-thumb">
-  <div class="publication-thumb"><img src="/img/pubs/adaptive.png" alt="Stick-figure doodle: sorting a mixed pile into pseudo-domain bins" loading="lazy" width="240" height="180"></div>
+  <a class="publication-thumb" href="https://arxiv.org/abs/2112.04766" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/img/pubs/adaptive.png" alt="Stick-figure doodle: sorting a mixed pile into pseudo-domain bins" loading="lazy" width="240" height="180"></a>
   <div class="publication-content">
     <div class="publication-title"><a href="https://arxiv.org/abs/2112.04766" target="_blank" rel="noopener noreferrer">Adaptive Methods for Aggregated Domain Generalization</a></div>
     <p class="publication-tldr"><span class="publication-tldr-label">TLDR</span> Training images often come from many different sources with no labels telling the model which is which. We automatically group them by visual style and train classifiers that adapt to each group, matching methods that had those source labels to begin with.</p>

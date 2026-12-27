@@ -80,5 +80,29 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
       </div>
       <Footer />
     </main>
+    <div class="copy-toast" role="status" aria-live="polite"></div>
+    <script>
+      // click an email link: copy the address and show a small note
+      // (falls back to opening the mail app if copying isn't allowed)
+      const toast = document.querySelector<HTMLElement>(".copy-toast");
+      let toastTimer: number | undefined;
+      document.addEventListener("click", async (e) => {
+        const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="mailto:"]');
+        if (!a || !navigator.clipboard) return;
+        e.preventDefault();
+        const email = a.getAttribute("href")!.replace("mailto:", "").split("?")[0];
+        try {
+          await navigator.clipboard.writeText(email);
+          if (toast) {
+            toast.textContent = `Email copied: ${email}`;
+            toast.classList.add("show");
+            window.clearTimeout(toastTimer);
+            toastTimer = window.setTimeout(() => toast.classList.remove("show"), 2200);
+          }
+        } catch {
+          window.location.href = a.href;
+        }
+      });
+    </script>
   </body>
 </html>

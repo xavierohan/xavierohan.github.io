@@ -17,3 +17,25 @@ html.dark {
   color-scheme: dark;
   background-color: #141414;
 }
+
+/* smooth colour fade when toggling dark mode */
+html.theme-fade,
+html.theme-fade * {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease !important;
+}
+
+/* "email copied" note */
+.copy-toast {
+  position: fixed; left: 50%; bottom: 1.5rem; z-index: 50;
+  transform: translate(-50%, 10px); opacity: 0; pointer-events: none;
+  padding: 0.55rem 1rem; border-radius: 0.6rem;
+  background: #111827; color: #fff; font-size: 0.85rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.copy-toast.show { opacity: 1; transform: translate(-50%, 0); }
+html.dark .copy-toast { background: #f3f4f6; color: #111827; }
+
+@media (prefers-reduced-motion: reduce) {
+  html.theme-fade, html.theme-fade * { transition: none !important; }
+}
