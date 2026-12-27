@@ -24,7 +24,7 @@ socials:
     link: https://twitter.com/xavierohan
 ---
 
-👋 Hi! I'm a second-year Ph.D. student in Computer Science at [Boston University](https://www.bu.edu/cs/), where I'm really fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptigp.github.io). I'm interested in how multimodal and generative models represent the visual world, where they fall short, and how we can make them better.
+<span class="wave" aria-hidden="true">👋</span> Hi! I'm a second-year Ph.D. student in Computer Science at [Boston University](https://www.bu.edu/cs/), where I'm really fortunate to be advised by [Prof. Deepti Ghadiyaram](https://deeptigp.github.io). I'm interested in how multimodal and generative models represent the visual world, where they fall short, and how we can make them better.
 
 <div class="acknowledgements">
 
@@ -43,6 +43,8 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 ---
 
 ## News
+
+<p class="section-quip">Good things that happened recently… Rejections (a lot) not pictured.</p>
 
 <div class="news-panel">
   <div class="news-panel-scroll" tabindex="0" role="region" aria-label="News updates">
@@ -111,6 +113,8 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 
 ## Education
 
+<p class="section-quip">Still a student.</p>
+
 <div class="section-container">
 <div class="experience-item">
   <div class="experience-content">
@@ -130,6 +134,8 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 </div>
 
 ## Research
+
+<p class="section-quip">What I spend most of my waking hours on, when I'm not watching Arsenal bottle a two-goal lead. TLDRs included.</p>
 
 <div class="section-container">
 <div class="pub-year-group"><span class="pub-year-group-label">2026</span><span class="pub-year-group-line"></span></div>
@@ -349,6 +355,8 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 </div>
 
 ## Experience
+
+<p class="section-quip">Places that were kind enough to let me in, and people who taught me a lot.</p>
 
 <div class="section-container">
 <div class="experience-item">

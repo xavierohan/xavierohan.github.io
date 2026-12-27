@@ -1436,3 +1436,63 @@ html.dark .prose .webpage-embed-wrapper {
 @media (prefers-reduced-motion: reduce) {
   .prose .experience-item, .prose .publication-item, .about .prose h1 { animation: none !important; }
 }
+
+/* waving hand: waves once on load, again on hover / tap */
+.prose .wave {
+  display: inline-block;
+  transform-origin: 70% 70%;
+  animation: wave 1.8s ease-in-out 0.5s 1 both;
+  cursor: default;
+}
+.prose .wave:hover,
+.prose .wave:active {
+  animation: wave-again 1.8s ease-in-out 1 both;
+}
+@keyframes wave {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  10%, 30% { transform: rotate(14deg); }
+  20% { transform: rotate(-8deg); }
+  40% { transform: rotate(-4deg); }
+  50% { transform: rotate(10deg); }
+}
+@keyframes wave-again {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  10%, 30% { transform: rotate(14deg); }
+  20% { transform: rotate(-8deg); }
+  40% { transform: rotate(-4deg); }
+  50% { transform: rotate(10deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .prose .wave, .prose .wave:hover, .prose .wave:active { animation: none; }
+}
+
+/* fun one-liner under each section heading */
+.prose .section-quip {
+  margin: -1.1rem 0 1.6rem;
+  font-size: 0.88em;
+  color: rgba(31, 41, 55, 0.55);
+}
+html.dark .prose .section-quip {
+  color: rgba(255, 255, 255, 0.45);
+}
+/* keep the gap under the one-liner the same in every section */
+.prose .section-quip + .section-container > .experience-item:first-child {
+  padding-top: 0;
+}
+.prose .section-quip + .news-panel {
+  margin-top: -0.95rem;
+}
+
+
+/* misc page */
+.prose .misc-note p { margin: 0 0 1rem; }
+.prose .misc-reach {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  margin-top: 0.4rem; padding: 0.45rem 0.9rem;
+  border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 0.5rem;
+  font-size: 0.9em; font-weight: 500; color: inherit; text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+}
+.prose .misc-reach:hover { background: rgba(0, 0, 0, 0.04); border-color: rgba(0, 0, 0, 0.2); opacity: 1; }
+html.dark .prose .misc-reach { border-color: rgba(255, 255, 255, 0.16); }
+html.dark .prose .misc-reach:hover { background: rgba(255, 255, 255, 0.06); }

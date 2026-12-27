@@ -67,6 +67,12 @@ export const Navbar: Component<{
             Writings
           </span>
         </a>
+
+        <a nav-item href="/misc" title="Misc">
+          <span class={`${props.activePage === "misc" ? 'text-c-dark font-medium' : ''}`}>
+            Misc
+          </span>
+        </a>
         
         {/* <a nav-item href="/search" title="Search">
           <span i-uil:search />

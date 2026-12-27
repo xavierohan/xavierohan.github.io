@@ -1,5 +1,6 @@
 ---
 layout: ../layouts/Misc.astro
+email: xavierohan1@gmail.com
 
 podcasts:
   - title: "Chris Williamson - Modern Wisdom"
