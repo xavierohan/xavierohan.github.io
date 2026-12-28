@@ -18,7 +18,7 @@ export interface Props {
 const { name, subname, subnote, avatar, socials } = Astro.props.frontmatter;
 ---
 
-<Layout class="about" title={`About - ${SITE.title}`}>
+<Layout class="about" title={SITE.title}>
   <div class="about-header mb-8">
     <h1 class="about-name">
       {name}

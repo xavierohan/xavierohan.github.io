@@ -25,6 +25,7 @@ const {
 
 const className = Astro.props.class || "";
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const previewImage = new URL("/img/preview.png", Astro.site);
 ---
 
 <!DOCTYPE html>
@@ -54,13 +55,22 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.title} />
+    <meta property="og:image" content={previewImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Xavier Thomas, PhD student at Boston University" />
 
     <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={previewImage} />
     <meta property="twitter:title" content={title} />
     <meta property="twitter:description" content={description} />
     <meta property="twitter:url" content={canonicalURL} />
 
-    <script>
+    <!-- inline so dark mode applies before the first paint (no white flash) -->
+    <script is:inline>
       (function () {
         // light by default; dark only if toggled earlier in this same tab
         localStorage.removeItem("solidjs-use-color-scheme"); // clear the old remembered choice
@@ -82,6 +92,26 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     </main>
     <div class="copy-toast" role="status" aria-live="polite"></div>
     <script>
+      // start loading a page when its link is hovered, focused or touched
+      const loaded = new Set([window.location.pathname]);
+      const preload = (e: Event) => {
+        const a = (e.target as Element | null)?.closest?.<HTMLAnchorElement>("a[href]");
+        if (!a || a.origin !== window.location.origin || a.target === "_blank") return;
+        if (/\.\w+$/.test(a.pathname) || loaded.has(a.pathname)) return; // pages only, once each
+        if ((navigator as any).connection?.saveData) return;
+        loaded.add(a.pathname);
+        const link = document.createElement("link");
+        if (link.relList.supports("prefetch")) {
+          link.rel = "prefetch";
+          link.href = a.href;
+          document.head.append(link);
+        } else {
+          fetch(a.href).catch(() => {});
+        }
+      };
+      for (const type of ["mouseover", "focusin", "touchstart"])
+        document.addEventListener(type, preload, { passive: true });
+
       // click an email link: copy the address and show a small note
       // (falls back to opening the mail app if copying isn't allowed)
       const toast = document.querySelector<HTMLElement>(".copy-toast");

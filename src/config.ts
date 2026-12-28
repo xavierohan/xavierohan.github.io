@@ -1,7 +1,7 @@
 export const SITE = {
   website: "https://xavierohan.github.io/",
   title: "Xavier Thomas",
-  desc: "",
+  desc: "PhD student at Boston University, working on how multimodal and generative models see the world.",
   author: "Xavier Thomas"
 };
 
