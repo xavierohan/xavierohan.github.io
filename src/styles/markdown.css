@@ -186,11 +186,11 @@ html.dark .prose .news-entry {
   line-height: 1.7;
   font-weight: 500;
   white-space: nowrap;
-  color: rgba(0, 0, 0, 0.35);
+  color: rgba(0, 0, 0, 0.58);
 }
 
 html.dark .prose .news-date {
-  color: rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.58);
 }
 
 /* Type labels */
@@ -704,7 +704,7 @@ html.dark .prose .experience-image {
 
 .prose .experience-advisor {
   @apply mt-3;
-  color: rgba(31, 41, 55, 0.55);
+  color: rgba(31, 41, 55, 0.68);
   font-size: 0.9em;
   letter-spacing: -0.005em;
   line-height: 1.6;
@@ -716,7 +716,7 @@ html.dark .prose .experience-image {
 }
 
 html.dark .prose .experience-advisor {
-  color: rgba(229, 231, 235, 0.55);
+  color: rgba(229, 231, 235, 0.65);
 }
 
 /** Minimalist Publication Styles **/
@@ -919,11 +919,11 @@ html.dark .prose .publication-thumb img {
   line-height: 1.75;
   letter-spacing: -0.008em;
   font-weight: 400;
-  color: rgba(0, 0, 0, 0.52);
+  color: rgba(0, 0, 0, 0.6);
 }
 
 html.dark .prose .publication-tldr {
-  color: rgba(255, 255, 255, 0.52);
+  color: rgba(255, 255, 255, 0.6);
 }
 
 .prose .publication-tldr-label {
@@ -1278,13 +1278,13 @@ html.dark .prose .exp-tag--intern {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: rgba(0, 0, 0, 0.28);
+  color: rgba(0, 0, 0, 0.58);
   white-space: nowrap;
   flex-shrink: 0;
 }
 
 html.dark .prose .pub-year-group-label {
-  color: rgba(255, 255, 255, 0.28);
+  color: rgba(255, 255, 255, 0.55);
 }
 
 .prose .pub-year-group-line {
@@ -1392,14 +1392,14 @@ html.dark .prose .webpage-embed-header {
 
 .prose .webpage-embed-link {
   @apply flex items-center justify-center w-6 h-6 rounded;
-  color: rgba(0, 0, 0, 0.5);
+  color: rgba(0, 0, 0, 0.58);
   transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
   text-decoration: none;
   flex-shrink: 0;
 }
 
 html.dark .prose .webpage-embed-link {
-  color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.58);
 }
 
 .prose .webpage-embed-link:hover {
@@ -1470,10 +1470,10 @@ html.dark .prose .webpage-embed-wrapper {
 .prose .section-quip {
   margin: -1.1rem 0 1.6rem;
   font-size: 0.88em;
-  color: rgba(31, 41, 55, 0.55);
+  color: rgba(31, 41, 55, 0.68);
 }
 html.dark .prose .section-quip {
-  color: rgba(255, 255, 255, 0.45);
+  color: rgba(255, 255, 255, 0.6);
 }
 /* keep the gap under the one-liner the same in every section */
 .prose .section-quip + .section-container > .experience-item:first-child {

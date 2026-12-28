@@ -21,7 +21,7 @@ export default defineConfig({
     ["bg-c", "bg-white dark:bg-gray-700"],
     ["text-c", "text-gray-800 dark:text-gray-200"],
     ["text-c-light", "text-c opacity-85"],
-    ["text-c-lighter", "text-c opacity-50"],
+    ["text-c-lighter", "text-c opacity-68"],
     ["text-c-dark", "text-black dark:text-white"],
     ["text-c-active", "text-brand dark:text-blue-300"],
     ["nav-item", "hstack space-x-1 text-c-light hover:text-c-dark transition-all duration-200 font-normal"],
