@@ -1509,3 +1509,71 @@ html.dark .prose .misc-reach:hover { background: rgba(255, 255, 255, 0.06); }
 }
 html.dark .prose a.publication-thumb:hover { box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4); }
 
+
+/* experience timeline: logos joined by a thin line, dates aligned right.
+   Scoped to .experience-timeline so Education keeps its own layout. */
+.prose .experience-timeline { --logo: 3.25rem; }
+.prose .experience-timeline .experience-item {
+  position: relative;
+  padding: 0 0 2.5rem;
+  border-bottom: 0 !important;
+}
+.prose .experience-timeline .experience-item:last-child { padding-bottom: 0; }
+.prose .experience-timeline .experience-item:hover { opacity: 1; }
+.prose .experience-timeline .experience-item:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--logo) / 2);
+  top: calc(var(--logo) + 0.6rem);
+  bottom: 0.6rem;
+  width: 1px;
+  background: rgba(0, 0, 0, 0.12);
+}
+html.dark .prose .experience-timeline .experience-item::before { background: rgba(255, 255, 255, 0.14); }
+.prose .experience-timeline .experience-image {
+  width: var(--logo);
+  height: var(--logo);
+  padding: 0;
+}
+html.dark .prose .experience-timeline .experience-image {
+  padding: 0.3rem;
+  background: #fff; /* matches the logos' own white, so no seams */
+  filter: brightness(0.92);
+}
+
+.prose .experience-timeline .experience-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 1.5rem;
+  align-items: baseline;
+}
+.prose .experience-timeline .experience-content > * { grid-column: 1 / -1; margin: 0 !important; }
+.prose .experience-timeline .experience-content > .experience-title { grid-area: 1 / 1; font-size: 1.1em; }
+.prose .experience-timeline .experience-content > .experience-date {
+  grid-area: 1 / 2;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.prose .experience-timeline .experience-content > .experience-org { grid-row: 2; }
+.prose .experience-timeline .experience-content > .experience-description { margin-top: 0.7rem !important; line-height: 1.7; }
+.prose .experience-timeline .experience-content > .experience-advisor { margin-top: 0.6rem !important; }
+
+/* BU: each research thread is a small heading with its text underneath */
+.prose .experience-timeline .experience-bullets {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1em;
+}
+.prose .experience-timeline .experience-bullets li { margin: 0 0 0.85rem !important; padding: 0; line-height: 1.7; opacity: 1; }
+.prose .experience-timeline .experience-bullets li:last-child { margin-bottom: 0 !important; }
+.prose .experience-timeline .experience-bullets li:hover { transform: none; }
+.prose .experience-timeline .experience-bullets li strong { display: block; font-weight: 500; }
+
+@media (max-width: 640px) {
+  .prose .experience-timeline { --logo: 2.6rem; }
+  .prose .experience-timeline .experience-item { padding-bottom: 2.25rem; }
+  html.dark .prose .experience-timeline .experience-image { padding: 0.2rem; }
+  /* not enough width for a date column: title, place, date */
+  .prose .experience-timeline .experience-content > .experience-date { grid-area: 3 / 1 / auto / -1; }
+}

@@ -358,7 +358,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
 
 <p class="section-quip">Places that were kind enough to let me in, and people who taught me a lot.</p>
 
-<div class="section-container">
+<div class="section-container experience-timeline">
 <div class="experience-item">
   <div class="experience-image">
     <img src="/img/my_imgs/bu.png" alt="Boston University">
@@ -369,9 +369,9 @@ Recently, I've been focused on finding where these models fail and fixing them. 
     <div class="experience-date">Jun 2024 – Present</div>
     <div class="experience-description">
       <ul class="experience-bullets">
-        <li><strong>Vision in Multimodal Large Language Models (MLLMs):</strong> Investigating limitations of visual understanding in MLLMs and developing methods to improve cross-modal alignment for robust multimodal reasoning.</li>
-        <li><strong>Evaluation of Video Generation Models:</strong> Designing and implementing novel evaluation metrics to assess human action fidelity, temporal consistency, and motion coherence in generative video models.</li>
-        <li><strong>Internal Representations of Diffusion Models:</strong> Analyzing diffusion models as representation learners by probing their intermediate states; demonstrating their effectiveness for downstream tasks such as classification, multi-modal reasoning, and domain generalization.</li>
+        <li><strong>Vision in Multimodal Large Language Models (MLLMs)</strong> Investigating limitations of visual understanding in MLLMs and developing methods to improve cross-modal alignment for robust multimodal reasoning.</li>
+        <li><strong>Evaluation of Video Generation Models</strong> Designing and implementing novel evaluation metrics to assess human action fidelity, temporal consistency, and motion coherence in generative video models.</li>
+        <li><strong>Internal Representations of Diffusion Models</strong> Analyzing diffusion models as representation learners by probing their intermediate states; demonstrating their effectiveness for downstream tasks such as classification, multi-modal reasoning, and domain generalization.</li>
       </ul>
     </div>
     <div class="experience-advisor">Advisor: <a href="https://deeptigp.github.io">Prof. Deepti Ghadiyaram</a></div>
@@ -384,7 +384,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
   </div>
   <div class="experience-content">
     <div class="experience-title">Machine Learning Engineer</div>
-    <div class="experience-org">ShareChat | Content and User Understanding Team</div>
+    <div class="experience-org">ShareChat · Content and User Understanding Team</div>
     <div class="experience-date">Jul 2022 – Jun 2023</div>
     <div class="experience-description">
       Integrated advanced computer vision pipelines into production, improving content classification and moderation capabilities on ShareChat (180M+ MAUs) and Moj (160M+ MAUs).
