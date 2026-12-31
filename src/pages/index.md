@@ -389,6 +389,7 @@ Recently, I've been focused on finding where these models fail and fixing them. 
     <div class="experience-description">
       Integrated advanced computer vision pipelines into production, improving content classification and moderation capabilities on ShareChat (180M+ MAUs) and Moj (160M+ MAUs).
     </div>
+    <div class="experience-advisor">Manager: <a href="https://www.linkedin.com/in/iamvikramgupta/">Vikram Gupta</a></div>
   </div>
 </div>
 
